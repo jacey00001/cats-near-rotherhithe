@@ -236,12 +236,16 @@ async function scrapeCelia(prev) {
       });
     }
     if (page >= Number(headers.get('x-wp-totalpages') || 1)) break;
+    await sleep(2000);
   }
 
-  await pool(cats, 4, async (c) => {
+  // One at a time, 2 seconds apart: the site's robots.txt asks for "Crawl-delay: 2".
+  // Only new or edited listings are fetched, so after the first run this is a handful of pages.
+  await pool(cats, 1, async (c) => {
     const old = prev.get(c.id);
     let d = old && old._modified === c._modified && old._detail ? old._detail : null;
     if (!d) {
+      await sleep(2000);
       const { body } = await get(c.url);
       let t = flat(body);
       const a = t.search(/\|\s*back to all [^|]*cats\s*\|/i);

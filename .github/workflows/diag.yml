@@ -1,0 +1,13 @@
+name: Diagnose source reachability
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          UA="Mozilla/5.0 (compatible; NearbyCatsDashboard/1.0; personal adoption dashboard)"
+          for u in "https://www.celiahammond.org/robots.txt" "https://www.celiahammond.org/adoption/lewisham/" "https://www.celiahammond.org/wp-json/wp/v2/cat-list?per_page=1"; do
+            curl -s -o /tmp/out -D /tmp/hdr -A "$UA" --max-time 30 -w "%{http_code} $u\n" "$u"
+            grep -iE "^(server|cf-|x-sucuri|x-litespeed|x-powered|wpe|x-cache)" /tmp/hdr | head -6
+            head -c 300 /tmp/out | tr '\n' ' '; echo; sleep 3
+          done
