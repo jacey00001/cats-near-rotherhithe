@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:05:41.565Z",
+ "updatedAt": "2026-12-11T20:11:39.083Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -21,7 +21,7 @@
    "distanceMi": 1.7,
    "count": 44,
    "kittens": 11,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-11T20:05:41.565Z"
   },
   {
@@ -39,7 +39,7 @@
    "distanceMi": 2.6,
    "count": 56,
    "kittens": 12,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-11T20:05:41.565Z"
   },
   {
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-11T20:05:41.565Z"
+   "lastOk": "2026-12-11T20:11:39.083Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 2,
    "status": "ok",
-   "lastOk": "2026-12-11T20:05:41.565Z"
+   "lastOk": "2026-12-11T20:11:39.083Z"
   }
  ],
  "moreLinks": [
