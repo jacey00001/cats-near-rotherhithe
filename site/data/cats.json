@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T20:14:34.343Z",
+ "updatedAt": "2026-12-12T11:08:37.279Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -19,10 +19,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/lewisham/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 1.7,
-   "count": 44,
-   "kittens": 11,
+   "count": 40,
+   "kittens": 9,
    "status": "ok",
-   "lastOk": "2026-12-11T20:14:34.343Z"
+   "lastOk": "2026-12-12T11:08:37.279Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 12,
    "status": "ok",
-   "lastOk": "2026-12-11T20:14:34.343Z"
+   "lastOk": "2026-12-12T11:08:37.279Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-11T20:14:34.343Z"
+   "lastOk": "2026-12-12T11:08:37.279Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 2,
    "status": "ok",
-   "lastOk": "2026-12-11T20:14:34.343Z"
+   "lastOk": "2026-12-12T11:08:37.279Z"
   }
  ],
  "moreLinks": [
@@ -99,6 +99,63 @@
  ],
  "cats": [
   {
+   "id": "battersea:frodo",
+   "shelterId": "battersea",
+   "name": "Frodo",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/frodo",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xztbuIAA-thumb.webp?itok=lAyK1Fcc",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 2,
+   "stage": "kitten",
+   "reserved": true,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-12T11:08:37.279Z",
+   "ageText": "2 months"
+  },
+  {
+   "id": "battersea:pepper",
+   "shelterId": "battersea",
+   "name": "Pepper",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pepper",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000toAPVIA2-thumb.webp?itok=Lyn45cQ2",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 80,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-12T11:08:37.279Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:yuki",
+   "shelterId": "battersea",
+   "name": "Yuki",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/yuki",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000wzn0sIAA-thumb.webp?itok=buMgCkWw",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 33,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-12T11:08:37.279Z",
+   "ageText": "2 years"
+  },
+  {
    "id": "celia:16622",
    "shelterId": "celia-canning-town",
    "name": "Regency",
@@ -107,7 +164,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:29:27Z",
    "_modified": "2026-12-10T14:22:10",
-   "ageMonths": 10,
+   "ageMonths": 10.1,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Meet Regency, a lovely ten-month-old girl who is looking for a loving home of her own.",
@@ -129,7 +186,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:24:54Z",
    "_modified": "2026-12-10T13:24:54",
-   "ageMonths": 60,
+   "ageMonths": 60.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Picture Perfect Petra!",
@@ -151,7 +208,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:23:12Z",
    "_modified": "2026-12-10T13:23:12",
-   "ageMonths": 4,
+   "ageMonths": 4.1,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Introducing Mac and her lovely mum, Cheese!",
@@ -173,7 +230,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:08:39Z",
    "_modified": "2026-12-10T13:11:57",
-   "ageMonths": 48,
+   "ageMonths": 48.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Tia Maria, a gorgeous four-year-old girl who came into our care after living as a garden stray.",
@@ -195,7 +252,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:07:15Z",
    "_modified": "2026-12-10T13:07:15",
-   "ageMonths": 3,
+   "ageMonths": 3.1,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Meet Maxine and Sugarplum, two gorgeous young tabby girls who are still finding their feet and learning that humans might not be…",
@@ -217,7 +274,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:01:19Z",
    "_modified": "2026-12-10T13:01:19",
-   "ageMonths": 6,
+   "ageMonths": 6.1,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Meet Peter Rabbit and his sister Cotton Tail, two gorgeous six-month-old kittens who are looking for a special home together.",
@@ -393,7 +450,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T13:52:24Z",
    "_modified": "2026-12-07T13:52:24",
-   "ageMonths": 7.1,
+   "ageMonths": 7.2,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Trio of friendly seven month siblings (two male and one female) who have come in to our care after their owner moved abroad.",
@@ -415,7 +472,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:33:27Z",
    "_modified": "2026-12-07T10:33:46",
-   "ageMonths": 24.1,
+   "ageMonths": 24.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Tara and Stormy are a very special mother and daughter duo looking for a loving home together.",
@@ -437,7 +494,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:30:29Z",
    "_modified": "2026-12-07T10:30:29",
-   "ageMonths": 6.1,
+   "ageMonths": 6.2,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Cosmos and Vera are a gorgeous brother and sister duo, both around 6 months old, who are looking for a loving home together.",
@@ -459,7 +516,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:29:30Z",
    "_modified": "2026-12-07T10:29:30",
-   "ageMonths": 5.1,
+   "ageMonths": 5.2,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Ember and Blaze are a gorgeous brother and sister duo, around 5 months old, who are looking for a loving home together.",
@@ -481,7 +538,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:28:02Z",
    "_modified": "2026-12-07T10:28:02",
-   "ageMonths": 48.1,
+   "ageMonths": 48.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Alfie is a handsome boy of around 4 years old who spent the last 2 years living as a stray before coming into our care.",
@@ -503,7 +560,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:26:46Z",
    "_modified": "2026-12-07T10:26:46",
-   "ageMonths": 60.1,
+   "ageMonths": 60.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Peter is a lovely 5-year-old boy who is ready to leave his days as a stray behind and find a home where he can finally settle…",
@@ -537,28 +594,6 @@
     "notCat": false
    },
    "ageText": null
-  },
-  {
-   "id": "celia:16502",
-   "shelterId": "celia-lewisham",
-   "name": "Willow and Cleo",
-   "url": "https://www.celiahammond.org/cat-list/willow-and-cleo/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Willowweb-768x451.webp",
-   "reserved": true,
-   "firstSeen": "2026-12-05T13:32:00Z",
-   "_modified": "2026-12-08T11:13:21",
-   "ageMonths": 2.7,
-   "stage": "kitten",
-   "sex": "F",
-   "blurb": "Willow and Cleo came in to our care as part of the recent rescue of 41 tabby cats from a one bed room flat after their owners…",
-   "_detail": {
-    "age": 2.5,
-    "stageHint": "adult",
-    "sex": "F",
-    "blurb": "Willow and Cleo came in to our care as part of the recent rescue of 41 tabby cats from a one bed room flat after their owners…",
-    "notCat": false
-   },
-   "ageText": "3 months"
   },
   {
    "id": "celia:16500",
@@ -635,7 +670,7 @@
    "reserved": false,
    "firstSeen": "2026-12-04T15:04:32Z",
    "_modified": "2026-12-04T15:04:32",
-   "ageMonths": 36.2,
+   "ageMonths": 36.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "Davina is a 2–3-year-old girl who has sadly had a rather unsettled start to life.",
@@ -767,7 +802,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T16:29:46Z",
    "_modified": "2026-11-25T16:29:46",
-   "ageMonths": 7.5,
+   "ageMonths": 7.6,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Bow and Tinsel are two gorgeous 7-month-old siblings looking for a forever home together.",
@@ -781,28 +816,6 @@
    "ageText": "8 months"
   },
   {
-   "id": "celia:16281",
-   "shelterId": "celia-lewisham",
-   "name": "Autumn and Maple",
-   "url": "https://www.celiahammond.org/cat-list/autumn-and-maple/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/Maple-255x300.webp",
-   "reserved": true,
-   "firstSeen": "2026-11-25T16:22:12Z",
-   "_modified": "2026-12-06T14:04:24",
-   "ageMonths": 24.5,
-   "stage": "adult",
-   "sex": "F",
-   "blurb": "Autumn and Maple are pair of young mother cats, approx 2 years old and presumed to be sisters who came into our care with six…",
-   "_detail": {
-    "age": 24,
-    "stageHint": "adult",
-    "sex": "F",
-    "blurb": "Autumn and Maple are pair of young mother cats, approx 2 years old and presumed to be sisters who came into our care with six…",
-    "notCat": false
-   },
-   "ageText": "2 years"
-  },
-  {
    "id": "celia:16268",
    "shelterId": "celia-canning-town",
    "name": "Beatrice",
@@ -811,7 +824,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:50:16Z",
    "_modified": "2026-11-25T15:50:16",
-   "ageMonths": 12.5,
+   "ageMonths": 12.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beatrice is a beautiful 1-year-old girl who is still finding her confidence and learning that the world isn't such a scary place.",
@@ -833,7 +846,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:48:10Z",
    "_modified": "2026-11-25T15:48:10",
-   "ageMonths": 10.5,
+   "ageMonths": 10.6,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Looking for a cat who will keep you entertained?",
@@ -855,7 +868,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:21:30Z",
    "_modified": "2026-11-25T15:21:30",
-   "ageMonths": 24.5,
+   "ageMonths": 24.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Stig and Harlem, a lovely mum and daughter pair looking for a special home together.",
@@ -877,7 +890,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:13:42Z",
    "_modified": "2026-11-25T15:13:42",
-   "ageMonths": 7.5,
+   "ageMonths": 7.6,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Piglet and Chickie are a lovely pair of 7-month-old brother and sister looking for a home together.",
@@ -899,7 +912,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T11:45:24Z",
    "_modified": "2026-11-25T15:18:04",
-   "ageMonths": 36.5,
+   "ageMonths": 36.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Mable is a 3-year-old girl looking for a special home where she can continue to build her confidence and enjoy the comforts of…",
@@ -921,7 +934,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:29:49Z",
    "_modified": "2026-11-25T15:53:31",
-   "ageMonths": 24.5,
+   "ageMonths": 24.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Anna is a nearly 2-year-old girl looking for a loving new home after being sadly left in a carrier with a note explaining that…",
@@ -943,7 +956,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:14:44Z",
    "_modified": "2026-11-25T09:15:32",
-   "ageMonths": 10.5,
+   "ageMonths": 10.6,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Arabella is a beautiful 10-month-old girl with the sweetest nature and a lovely little personality that is really starting to…",
@@ -986,7 +999,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/Smurf2-768x576.webp",
    "reserved": false,
    "firstSeen": "2026-11-22T18:44:45Z",
-   "_modified": "2026-11-25T19:01:58",
+   "_modified": "2026-12-12T09:47:32",
    "ageMonths": null,
    "stage": "unknown",
    "sex": "M",
@@ -1031,7 +1044,7 @@
    "reserved": false,
    "firstSeen": "2026-11-22T11:18:58Z",
    "_modified": "2026-11-25T14:25:56",
-   "ageMonths": 60.6,
+   "ageMonths": 60.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Pinky is a friendly 5 year old deaf white female cat who has come into our care after her owner sadly passed away.",
@@ -1316,7 +1329,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/DollyASM-768x683.webp",
    "reserved": false,
    "firstSeen": "2026-11-04T19:55:42Z",
-   "_modified": "2026-11-04T19:55:42",
+   "_modified": "2026-12-12T09:48:39",
    "ageMonths": null,
    "stage": "unknown",
    "sex": "F",
@@ -1441,28 +1454,6 @@
    "ageText": null
   },
   {
-   "id": "celia:15767",
-   "shelterId": "celia-lewisham",
-   "name": "Cecil",
-   "url": "https://www.celiahammond.org/cat-list/cecil-2/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/10/Cecilweb1-768x576.webp",
-   "reserved": true,
-   "firstSeen": "2026-10-30T21:37:07Z",
-   "_modified": "2026-11-25T18:04:13",
-   "ageMonths": 145.4,
-   "stage": "senior",
-   "sex": "M",
-   "blurb": "Cecil is an approx 10-12 year old male cat who came in to our care after his owners died.",
-   "_detail": {
-    "age": 144,
-    "stageHint": "unknown",
-    "sex": "M",
-    "blurb": "Cecil is an approx 10-12 year old male cat who came in to our care after his owners died.",
-    "notCat": false
-   },
-   "ageText": "12 years"
-  },
-  {
    "id": "celia:15761",
    "shelterId": "celia-lewisham",
    "name": "Evan",
@@ -1529,28 +1520,6 @@
    "ageText": "6 months"
   },
   {
-   "id": "celia:15649",
-   "shelterId": "celia-lewisham",
-   "name": "Cassandra and 2 Kittens",
-   "url": "https://www.celiahammond.org/cat-list/cassandra-and-kittens/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/10/cassandra17-768x576.webp",
-   "reserved": false,
-   "firstSeen": "2026-10-18T20:56:34Z",
-   "_modified": "2026-11-02T20:14:57",
-   "ageMonths": 2.5,
-   "stage": "kitten",
-   "sex": "mixed",
-   "blurb": "Cassandra is a friendly female cat who was living stray when she gave birth to her six kittens in a garden.",
-   "_detail": {
-    "age": 0.7,
-    "stageHint": "kitten",
-    "sex": "mixed",
-    "blurb": "Cassandra is a friendly female cat who was living stray when she gave birth to her six kittens in a garden.",
-    "notCat": false
-   },
-   "ageText": "3 months"
-  },
-  {
    "id": "celia:15501",
    "shelterId": "celia-canning-town",
    "name": "Christina and kittens",
@@ -1603,7 +1572,7 @@
    "reserved": false,
    "firstSeen": "2026-10-13T15:46:00Z",
    "_modified": "2026-10-13T16:07:13",
-   "ageMonths": 61.9,
+   "ageMonths": 62,
    "stage": "adult",
    "sex": "F",
    "blurb": "These two gorgeous 5-year-old tabby girls are looking for a patient, loving home where they can settle in at their own pace and…",
@@ -1801,7 +1770,7 @@
    "reserved": false,
    "firstSeen": "2026-09-07T13:46:16Z",
    "_modified": "2026-11-30T12:15:41",
-   "ageMonths": 9.1,
+   "ageMonths": 9.2,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Basil and Buster are brothers who are six months old.",
@@ -1955,7 +1924,7 @@
    "reserved": false,
    "firstSeen": "2026-07-20T11:02:39Z",
    "_modified": "2026-07-20T11:02:39",
-   "ageMonths": 16.7,
+   "ageMonths": 16.8,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Meet Gabrella, Joxer & Xena – a beautiful family looking for their happy ending together.",
@@ -2299,25 +2268,6 @@
    "ageText": "2 years"
   },
   {
-   "id": "battersea:angel",
-   "shelterId": "battersea",
-   "name": "Angel",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/angel",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xjy9QIAQ-thumb.webp?itok=DJGzn4Lp",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 7,
-   "stage": "kitten",
-   "reserved": true,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "7 months"
-  },
-  {
    "id": "battersea:blitzen",
    "shelterId": "battersea",
    "name": "Blitzen",
@@ -2403,7 +2353,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 89,
    "stage": "adult",
-   "reserved": true,
+   "reserved": false,
    "sex": "M",
    "blurb": "This mini panther is an affectionate and loving boy who adores flopping down beside his favourite people and rolling around as…",
    "_detail": {
@@ -2604,25 +2554,6 @@
    "ageText": "2 years"
   },
   {
-   "id": "battersea:snoopy",
-   "shelterId": "battersea",
-   "name": "Snoopy",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snoopy",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xgqBcIAI-thumb.webp?itok=9UFatxZs",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 76,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!"
-   },
-   "firstSeen": null,
-   "ageText": "6 years"
-  },
-  {
    "id": "battersea:snowy",
    "shelterId": "battersea",
    "name": "Snowy",
@@ -2718,25 +2649,6 @@
    "ageText": "4 years"
   },
   {
-   "id": "battersea:tubbs",
-   "shelterId": "battersea",
-   "name": "Tubbs",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tubbs",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xmX1hIAE-thumb.webp?itok=ca3N5N0D",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 48,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "How can you resist those adorable chubby cheeks?",
-   "_detail": {
-    "sex": "M",
-    "blurb": "How can you resist those adorable chubby cheeks?"
-   },
-   "firstSeen": null,
-   "ageText": "4 years"
-  },
-  {
    "id": "battersea:wellington",
    "shelterId": "battersea",
    "name": "Wellington",
@@ -2764,7 +2676,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 66,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "F",
    "blurb": "Zoe is a lovely little lady who is sure to make someone very happy.",
    "_detail": {
