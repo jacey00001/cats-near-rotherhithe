@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T14:07:20.581Z",
+ "updatedAt": "2026-12-15T12:00:53.638Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -21,7 +21,7 @@
    "distanceMi": 1.7,
    "count": 40,
    "kittens": 9,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-14T14:07:20.581Z"
   },
   {
@@ -39,7 +39,7 @@
    "distanceMi": 2.6,
    "count": 56,
    "kittens": 12,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-14T14:07:20.581Z"
   },
   {
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-14T14:07:20.581Z"
+   "lastOk": "2026-12-15T12:00:53.638Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-14T14:07:20.581Z"
+   "lastOk": "2026-12-15T12:00:53.638Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,44 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:sweet-potato-pie",
+   "shelterId": "battersea",
+   "name": "Sweet potato pie",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sweet-potato-pie",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xur7hIAA-thumb.webp?itok=--NxkwNG",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 24,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-15T12:00:53.638Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:tariq",
+   "shelterId": "battersea",
+   "name": "Tariq",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tariq",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhYneIAE-thumb.webp?itok=hf6kC_Bh",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 36,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home."
+   },
+   "firstSeen": "2026-12-15T12:00:53.638Z",
+   "ageText": "3 years"
+  },
   {
    "id": "battersea:kai",
    "shelterId": "battersea",
@@ -312,7 +350,7 @@
    "shelterId": "battersea",
    "name": "Snoopy",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snoopy",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xgqBcIAI-thumb.webp?itok=9UFatxZs",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBWMzIAO-thumb.webp?itok=3f1kYA9A",
    "breed": "Domestic Short-hair",
    "ageMonths": 76,
    "stage": "adult",
@@ -2562,7 +2600,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 25,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "M",
    "blurb": null,
    "_detail": {
@@ -2628,44 +2666,6 @@
    },
    "firstSeen": null,
    "ageText": "6 years"
-  },
-  {
-   "id": "battersea:gingerbread-man",
-   "shelterId": "battersea",
-   "name": "The gingerbread man",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/gingerbread-man",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xwWc8IAE-thumb.webp?itok=ZK2DninI",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 49,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "4 years"
-  },
-  {
-   "id": "battersea:wellington",
-   "shelterId": "battersea",
-   "name": "Wellington",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wellington",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x1LqAIAU-thumb.webp?itok=JY9FpNm0",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 63,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "5 years"
   },
   {
    "id": "battersea:zoe",
