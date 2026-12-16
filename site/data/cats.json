@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T05:57:29.240Z",
+ "updatedAt": "2026-12-16T17:15:21.931Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -21,7 +21,7 @@
    "distanceMi": 1.7,
    "count": 38,
    "kittens": 9,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-16T05:57:29.240Z"
   },
   {
@@ -39,7 +39,7 @@
    "distanceMi": 2.6,
    "count": 57,
    "kittens": 12,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-16T05:57:29.240Z"
   },
   {
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-16T05:57:29.240Z"
+   "lastOk": "2026-12-16T17:15:21.931Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-16T05:57:29.240Z"
+   "lastOk": "2026-12-16T17:15:21.931Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,63 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:oregon",
+   "shelterId": "battersea",
+   "name": "Oregon",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/oregon",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xIQ3iIAG-thumb.webp?itok=X_hmZ-3M",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 33,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-16T17:15:21.931Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:pogue",
+   "shelterId": "battersea",
+   "name": "Pogue",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pogue",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhQGfIAM-thumb.webp?itok=GOyaLqOF",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 64,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "This lady might be dinky, but she has a big personality and loves being around her favourite humans.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "This lady might be dinky, but she has a big personality and loves being around her favourite humans."
+   },
+   "firstSeen": "2026-12-16T17:15:21.931Z",
+   "ageText": "5 years"
+  },
+  {
+   "id": "battersea:wallace",
+   "shelterId": "battersea",
+   "name": "Wallace",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wallace",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBNQDIA4-thumb.webp?itok=z5dkldVc",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 31,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-16T17:15:21.931Z",
+   "ageText": "2 years"
+  },
   {
    "id": "battersea:figgy-pudding",
    "shelterId": "battersea",
@@ -122,7 +179,7 @@
    "shelterId": "battersea",
    "name": "Meowmi",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/meowmi",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000y0f75IAA-thumb.webp?itok=p4JQkfe5",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yJtmEIAS-thumb.webp?itok=SgI5BFWG",
    "breed": "Domestic Short-hair",
    "ageMonths": 40,
    "stage": "adult",
@@ -141,7 +198,7 @@
    "shelterId": "battersea",
    "name": "Nomi",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/nomi",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000y0bgAIAQ-thumb.webp?itok=h2mOeUbP",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yIziWIAS-thumb.webp?itok=nwklIyD2",
    "breed": "Domestic Short-hair",
    "ageMonths": 40,
    "stage": "adult",
@@ -224,7 +281,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 22,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "M",
    "blurb": null,
    "_detail": {
@@ -328,63 +385,6 @@
    },
    "firstSeen": "2026-12-13T21:38:58.200Z",
    "ageText": "9 years"
-  },
-  {
-   "id": "battersea:taz",
-   "shelterId": "battersea",
-   "name": "Taz",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/taz",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 38,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-13T21:38:58.200Z",
-   "ageText": "3 years"
-  },
-  {
-   "id": "battersea:coco",
-   "shelterId": "battersea",
-   "name": "Coco",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/coco",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xmH9RIAU-thumb.webp?itok=qgTk5VPI",
-   "breed": "Domestic Medium-hair",
-   "ageMonths": 29,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "F",
-   "blurb": "Coco is a lovely, friendly girl with a sweet personality.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "Coco is a lovely, friendly girl with a sweet personality."
-   },
-   "firstSeen": "2026-12-13T04:28:17.762Z",
-   "ageText": "2 years"
-  },
-  {
-   "id": "battersea:edwina",
-   "shelterId": "battersea",
-   "name": "Edwina",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/edwina",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xbsYyIAI-thumb.webp?itok=cYSXBcYw",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 24,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime."
-   },
-   "firstSeen": "2026-12-13T04:28:17.762Z",
-   "ageText": "2 years"
   },
   {
    "id": "battersea:hank",
