@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T05:54:05.455Z",
+ "updatedAt": "2026-12-17T13:07:17.076Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 9,
    "status": "ok",
-   "lastOk": "2026-12-17T05:54:05.455Z"
+   "lastOk": "2026-12-17T13:07:17.076Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 55,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-17T05:54:05.455Z"
+   "lastOk": "2026-12-17T13:07:17.076Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-17T05:54:05.455Z"
+   "lastOk": "2026-12-17T13:07:17.076Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-17T05:54:05.455Z"
+   "lastOk": "2026-12-17T13:07:17.076Z"
   }
  ],
  "moreLinks": [
@@ -99,6 +99,253 @@
  ],
  "cats": [
   {
+   "id": "battersea:aswad",
+   "shelterId": "battersea",
+   "name": "Aswad",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/aswad",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 43,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Big cheeks, lots to say and plenty of love to give!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Big cheeks, lots to say and plenty of love to give!"
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:atlas",
+   "shelterId": "battersea",
+   "name": "Atlas",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/atlas",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Ragdoll",
+   "ageMonths": 56,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Atlas is a chatty lad who loves to tell his carers all about his day as you go and visit him.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Atlas is a chatty lad who loves to tell his carers all about his day as you go and visit him."
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "4 years"
+  },
+  {
+   "id": "battersea:banana",
+   "shelterId": "battersea",
+   "name": "Banana",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/banana",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 155,
+   "stage": "senior",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "12 years"
+  },
+  {
+   "id": "battersea:fred-wells",
+   "shelterId": "battersea",
+   "name": "Fred wells",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/fred-wells",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 61,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Are you ready for long chats and endless snuggles?",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Are you ready for long chats and endless snuggles?"
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "5 years"
+  },
+  {
+   "id": "battersea:haymitch",
+   "shelterId": "battersea",
+   "name": "Haymitch",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/haymitch",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yO3v6IAC-thumb.webp?itok=0hOozF-m",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 12,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Now this boy will be shy when you first meet him but he is such a love bug, it doesn't take long for him to warm to people and…",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Now this boy will be shy when you first meet him but he is such a love bug, it doesn't take long for him to warm to people and…"
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "12 months"
+  },
+  {
+   "id": "battersea:kiana",
+   "shelterId": "battersea",
+   "name": "Kiana",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kiana",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 115,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "A chatty little sweetheart who loves head bumps, cuddles and plenty of fuss!",
+   "_detail": {
+    "sex": "F",
+    "blurb": "A chatty little sweetheart who loves head bumps, cuddles and plenty of fuss!"
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "9 years"
+  },
+  {
+   "id": "battersea:opal",
+   "shelterId": "battersea",
+   "name": "Opal",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/opal",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 30,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "Opal is a very pretty, shy and sensitive girl who has a lovely affectionate side just waiting to shine.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Opal is a very pretty, shy and sensitive girl who has a lovely affectionate side just waiting to shine."
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:pim",
+   "shelterId": "battersea",
+   "name": "Pim",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pim",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000wUocNIAS-thumb.webp?itok=0eI9-IaA",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 23,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "23 months"
+  },
+  {
+   "id": "battersea:ren",
+   "shelterId": "battersea",
+   "name": "Ren",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ren",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 78,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:sophie",
+   "shelterId": "battersea",
+   "name": "Sophie",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sophie",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 36,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "This delicious lady can be a bit shy when you first meet her but it doesn't take long for her to make friends.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "This delicious lady can be a bit shy when you first meet her but it doesn't take long for her to make friends."
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:taz",
+   "shelterId": "battersea",
+   "name": "Taz",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/taz",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yNeK1IAK-thumb.webp?itok=NM6wSpiU",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 38,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:ty",
+   "shelterId": "battersea",
+   "name": "Ty",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ty",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "British Longhair",
+   "ageMonths": 15,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "This handsome tabby boy is ready to find his new home.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "This handsome tabby boy is ready to find his new home."
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "15 months"
+  },
+  {
+   "id": "battersea:wellington",
+   "shelterId": "battersea",
+   "name": "Wellington",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wellington",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x1LqAIAU-thumb.webp?itok=JY9FpNm0",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 64,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-17T13:07:17.076Z",
+   "ageText": "5 years"
+  },
+  {
    "id": "battersea:oregon",
    "shelterId": "battersea",
    "name": "Oregon",
@@ -116,25 +363,6 @@
    },
    "firstSeen": "2026-12-16T17:15:21.931Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:pogue",
-   "shelterId": "battersea",
-   "name": "Pogue",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pogue",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhQGfIAM-thumb.webp?itok=GOyaLqOF",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 65,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "This lady might be dinky, but she has a big personality and loves being around her favourite humans.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "This lady might be dinky, but she has a big personality and loves being around her favourite humans."
-   },
-   "firstSeen": "2026-12-16T17:15:21.931Z",
-   "ageText": "5 years"
   },
   {
    "id": "battersea:wallace",
@@ -219,25 +447,6 @@
    "ageText": "7 years"
   },
   {
-   "id": "battersea:meowmi",
-   "shelterId": "battersea",
-   "name": "Meowmi",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/meowmi",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yJtmEIAS-thumb.webp?itok=SgI5BFWG",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 40,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "A charming little flirt with lots of love to give!",
-   "_detail": {
-    "sex": "M",
-    "blurb": "A charming little flirt with lots of love to give!"
-   },
-   "firstSeen": "2026-12-16T05:57:29.240Z",
-   "ageText": "3 years"
-  },
-  {
    "id": "battersea:nomi",
    "shelterId": "battersea",
    "name": "Nomi",
@@ -276,25 +485,6 @@
    "ageText": "2 years"
   },
   {
-   "id": "battersea:tariq",
-   "shelterId": "battersea",
-   "name": "Tariq",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tariq",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhYneIAE-thumb.webp?itok=hf6kC_Bh",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 36,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home.",
-   "_detail": {
-    "sex": "M",
-    "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home."
-   },
-   "firstSeen": "2026-12-15T12:00:53.638Z",
-   "ageText": "3 years"
-  },
-  {
    "id": "celia:16663",
    "shelterId": "celia-canning-town",
    "name": "Elsie",
@@ -315,25 +505,6 @@
     "notCat": false
    },
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:kai",
-   "shelterId": "battersea",
-   "name": "Kai",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kai",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xkhw8IAA-thumb.webp?itok=5oR9y9Rz",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 22,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-14T14:07:20.581Z",
-   "ageText": "22 months"
   },
   {
    "id": "battersea:luci",
@@ -374,25 +545,6 @@
    "ageText": "12 years"
   },
   {
-   "id": "battersea:cooper",
-   "shelterId": "battersea",
-   "name": "Cooper",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/cooper",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xkVeqIAE-thumb.webp?itok=bscprU1l",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 52,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "This handsome boy is so unique with his majestic black smudges!",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This handsome boy is so unique with his majestic black smudges!"
-   },
-   "firstSeen": "2026-12-13T21:38:58.200Z",
-   "ageText": "4 years"
-  },
-  {
    "id": "battersea:snowy",
    "shelterId": "battersea",
    "name": "Snowy",
@@ -429,82 +581,6 @@
    },
    "firstSeen": "2026-12-13T21:38:58.200Z",
    "ageText": "9 years"
-  },
-  {
-   "id": "battersea:hank",
-   "shelterId": "battersea",
-   "name": "Hank",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/hank",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000qgsXaIAI-thumb.webp?itok=0Tva9psT",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 33,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-13T04:28:17.762Z",
-   "ageText": "2 years"
-  },
-  {
-   "id": "battersea:happy",
-   "shelterId": "battersea",
-   "name": "Happy",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/happy",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000wX3DpIAK-thumb.webp?itok=B2wyzabN",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 40,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-13T04:28:17.762Z",
-   "ageText": "3 years"
-  },
-  {
-   "id": "battersea:snoopy",
-   "shelterId": "battersea",
-   "name": "Snoopy",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snoopy",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBWMzIAO-thumb.webp?itok=3f1kYA9A",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 76,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!"
-   },
-   "firstSeen": "2026-12-13T04:28:17.762Z",
-   "ageText": "6 years"
-  },
-  {
-   "id": "battersea:pepper",
-   "shelterId": "battersea",
-   "name": "Pepper",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pepper",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000toAPVIA2-thumb.webp?itok=Lyn45cQ2",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 80,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-12T11:08:37.279Z",
-   "ageText": "6 years"
   },
   {
    "id": "celia:16622",
@@ -999,7 +1075,7 @@
    "reserved": false,
    "firstSeen": "2026-11-27T14:21:04Z",
    "_modified": "2026-12-01T15:04:09",
-   "ageMonths": 48.6,
+   "ageMonths": 48.7,
    "stage": "adult",
    "sex": "M",
    "blurb": "Antonio is a rather special 4-year-old boy who has found himself looking for a new home after being hit by a car.",
@@ -1021,7 +1097,7 @@
    "reserved": true,
    "firstSeen": "2026-11-27T14:18:14Z",
    "_modified": "2026-12-16T09:28:08",
-   "ageMonths": 120.6,
+   "ageMonths": 120.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Reserved Sunny is a gorgeous 10-year-old neutered girl who is looking for a loving home where she can finally put her difficult…",
@@ -1351,7 +1427,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T14:47:22Z",
    "_modified": "2026-12-05T12:52:48",
-   "ageMonths": 36.9,
+   "ageMonths": 37,
    "stage": "adult",
    "sex": "M",
    "blurb": "Teddy is a friendly male cat approx 2-3 years old who was brought to us as a stray after he kept breaking into peoples homes in…",
@@ -1373,7 +1449,7 @@
    "reserved": true,
    "firstSeen": "2026-11-18T13:24:04Z",
    "_modified": "2026-12-14T10:42:49",
-   "ageMonths": 36.9,
+   "ageMonths": 37,
    "stage": "adult",
    "sex": "M",
    "blurb": "Monty is a very friendly approx 3 year male cat who came to us as a stray with a very nasty wound on the back of his neck.",
@@ -1417,7 +1493,7 @@
    "reserved": true,
    "firstSeen": "2026-11-18T13:08:39Z",
    "_modified": "2026-12-14T10:40:53",
-   "ageMonths": 48.9,
+   "ageMonths": 49,
    "stage": "adult",
    "sex": "F",
    "blurb": "We took Star in after she was reported to us as having been living on scaffolding six floors up on a block of flats for six…",
@@ -1483,7 +1559,7 @@
    "reserved": false,
    "firstSeen": "2026-11-12T11:30:27Z",
    "_modified": "2026-11-12T14:35:51",
-   "ageMonths": 49.1,
+   "ageMonths": 49.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Jersey, 4 years old, is looking for a warm and loving home!",
@@ -1769,7 +1845,7 @@
    "reserved": true,
    "firstSeen": "2026-10-18T21:50:36Z",
    "_modified": "2026-11-27T10:12:40",
-   "ageMonths": 5.9,
+   "ageMonths": 6,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Gizmo is a friendly mother cat who is being cared for in one of our foster homes along with her 4 month old kittens Greta and…",
@@ -2487,25 +2563,6 @@
    "ageText": "2 years"
   },
   {
-   "id": "battersea:blitzen",
-   "shelterId": "battersea",
-   "name": "Blitzen",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/blitzen",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xn6iHIAQ-thumb.webp?itok=BLLAzJAX",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 49,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "4 years"
-  },
-  {
    "id": "cp-blackheath:73527",
    "shelterId": "cp-blackheath",
    "name": "Chia",
@@ -2521,44 +2578,6 @@
     "sex": "F",
     "ageMonths": 28,
     "breed": "Domestic short hair"
-   },
-   "firstSeen": null,
-   "ageText": "2 years"
-  },
-  {
-   "id": "battersea:domino",
-   "shelterId": "battersea",
-   "name": "Domino",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/domino",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xanIAIAY-thumb.webp?itok=oWrZKDFS",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 15,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "15 months"
-  },
-  {
-   "id": "battersea:kasper",
-   "shelterId": "battersea",
-   "name": "Kasper",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kasper",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xeyJjIAI-thumb.webp?itok=sMSCLxWy",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 25,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
    },
    "firstSeen": null,
    "ageText": "2 years"
@@ -2600,25 +2619,6 @@
    },
    "firstSeen": null,
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:sulley",
-   "shelterId": "battersea",
-   "name": "Sulley",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sulley",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000uwW2UIAU-thumb.webp?itok=ZWSuzYwm",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 77,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": null,
-   "ageText": "6 years"
   }
  ]
 }
