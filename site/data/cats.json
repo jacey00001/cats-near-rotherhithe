@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:37:48.436Z",
+ "updatedAt": "2026-12-18T17:43:18.806Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -19,10 +19,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/lewisham/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 1.7,
-   "count": 38,
+   "count": 39,
    "kittens": 9,
    "status": "ok",
-   "lastOk": "2026-12-18T09:37:48.436Z"
+   "lastOk": "2026-12-18T17:43:18.806Z"
   },
   {
    "id": "celia-canning-town",
@@ -37,10 +37,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/canning-town/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 2.6,
-   "count": 55,
+   "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-18T09:37:48.436Z"
+   "lastOk": "2026-12-18T17:43:18.806Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-18T09:37:48.436Z"
+   "lastOk": "2026-12-18T17:43:18.806Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-18T09:37:48.436Z"
+   "lastOk": "2026-12-18T17:43:18.806Z"
   }
  ],
  "moreLinks": [
@@ -99,13 +99,32 @@
  ],
  "cats": [
   {
-   "id": "battersea:blitzen",
+   "id": "battersea:kai",
    "shelterId": "battersea",
-   "name": "Blitzen",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/blitzen",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xn6iHIAQ-thumb.webp?itok=BLLAzJAX",
+   "name": "Kai",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kai",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xkhw8IAA-thumb.webp?itok=5oR9y9Rz",
    "breed": "Domestic Short-hair",
-   "ageMonths": 49,
+   "ageMonths": 22,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "22 months"
+  },
+  {
+   "id": "battersea:luci",
+   "shelterId": "battersea",
+   "name": "Luci",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/luci",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000weWFwIAM-thumb.webp?itok=YNG2SfXC",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 20,
    "stage": "adult",
    "reserved": true,
    "sex": "F",
@@ -114,27 +133,251 @@
     "sex": "F",
     "blurb": null
    },
-   "firstSeen": "2026-12-18T09:37:48.436Z",
-   "ageText": "4 years"
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "20 months"
   },
   {
-   "id": "battersea:meowmi",
+   "id": "battersea:pepper",
    "shelterId": "battersea",
-   "name": "Meowmi",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/meowmi",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yJtmEIAS-thumb.webp?itok=SgI5BFWG",
+   "name": "Pepper",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pepper",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000toAPVIA2-thumb.webp?itok=Lyn45cQ2",
    "breed": "Domestic Short-hair",
-   "ageMonths": 40,
+   "ageMonths": 80,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:riley",
+   "shelterId": "battersea",
+   "name": "Riley",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/riley",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xsQoLIAU-thumb.webp?itok=ewEvlbEz",
+   "breed": "Domestic Medium-hair",
+   "ageMonths": 25,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "F",
+   "blurb": "Say hello to Riley, a playful little character with plenty to say, a love for fun and the most adorable squirrel tail!",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Say hello to Riley, a playful little character with plenty to say, a love for fun and the most adorable squirrel tail!"
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:sanchez",
+   "shelterId": "battersea",
+   "name": "Sanchez",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sanchez",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 156,
+   "stage": "senior",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Sanchez is a snuggly little guy who is looking for a loving retirement home.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Sanchez is a snuggly little guy who is looking for a loving retirement home."
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "13 years"
+  },
+  {
+   "id": "battersea:snoopy",
+   "shelterId": "battersea",
+   "name": "Snoopy",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snoopy",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBWMzIAO-thumb.webp?itok=3f1kYA9A",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 76,
    "stage": "adult",
    "reserved": false,
    "sex": "M",
-   "blurb": "A charming little flirt with lots of love to give!",
+   "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!",
    "_detail": {
     "sex": "M",
-    "blurb": "A charming little flirt with lots of love to give!"
+    "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!"
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:tariq",
+   "shelterId": "battersea",
+   "name": "Tariq",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tariq",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhYneIAE-thumb.webp?itok=hf6kC_Bh",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 36,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home."
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:wallace",
+   "shelterId": "battersea",
+   "name": "Wallace",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wallace",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBNQDIA4-thumb.webp?itok=z5dkldVc",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 31,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-18T17:43:18.806Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "celia:16725",
+   "shelterId": "celia-canning-town",
+   "name": "Joaquin Phoenix and Teetoo",
+   "url": "https://www.celiahammond.org/cat-list/joaquin-phoenix-and-teetoo/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/IMG_1623-scaled-e1797611806715-768x1024.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T16:37:30Z",
+   "_modified": "2026-12-18T16:37:30",
+   "ageMonths": null,
+   "stage": "unknown",
+   "sex": "mixed",
+   "blurb": "Joaquin Phoenix (male, 7 months) and Teetoo (female, 2 years) are bonded friends who love a good rough and tumble with each other!",
+   "_detail": {
+    "age": null,
+    "stageHint": "unknown",
+    "sex": "mixed",
+    "blurb": "Joaquin Phoenix (male, 7 months) and Teetoo (female, 2 years) are bonded friends who love a good rough and tumble with each other!",
+    "notCat": false
+   },
+   "ageText": null
+  },
+  {
+   "id": "celia:16706",
+   "shelterId": "celia-lewisham",
+   "name": "Billy",
+   "url": "https://www.celiahammond.org/cat-list/billy/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Billyweb-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T13:39:29Z",
+   "_modified": "2026-12-18T13:39:29",
+   "ageMonths": 168,
+   "stage": "senior",
+   "sex": "M",
+   "blurb": "Billy is a 14 year old male cat who is in need of a new home after his elderly owner could no longer care for him.",
+   "_detail": {
+    "age": 168,
+    "stageHint": "senior",
+    "sex": "M",
+    "blurb": "Billy is a 14 year old male cat who is in need of a new home after his elderly owner could no longer care for him.",
+    "notCat": false
+   },
+   "ageText": "14 years"
+  },
+  {
+   "id": "celia:16697",
+   "shelterId": "celia-canning-town",
+   "name": "Toby, Zelda and Wellington",
+   "url": "https://www.celiahammond.org/cat-list/toby-zelda-and-wellington/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/ZeldaTobyWell-768x768.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T09:58:27Z",
+   "_modified": "2026-12-18T09:59:13",
+   "ageMonths": null,
+   "stage": "unknown",
+   "sex": null,
+   "blurb": "Meet Toby, Zelda and Wellington – a very special trio looking for a home where they can stay together.",
+   "_detail": {
+    "age": null,
+    "stageHint": "unknown",
+    "sex": null,
+    "blurb": "Meet Toby, Zelda and Wellington – a very special trio looking for a home where they can stay together.",
+    "notCat": false
+   },
+   "ageText": null
+  },
+  {
+   "id": "celia:16691",
+   "shelterId": "celia-canning-town",
+   "name": "Zanna",
+   "url": "https://www.celiahammond.org/cat-list/zanna/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Zanna1-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T09:52:15Z",
+   "_modified": "2026-12-18T09:52:15",
+   "ageMonths": 84,
+   "stage": "adult",
+   "sex": "F",
+   "blurb": "Meet Zanna, our lovely, cuddly girl who is on the hunt for her very own lap to call home!",
+   "_detail": {
+    "age": 84,
+    "stageHint": "unknown",
+    "sex": "F",
+    "blurb": "Meet Zanna, our lovely, cuddly girl who is on the hunt for her very own lap to call home!",
+    "notCat": false
+   },
+   "ageText": "7 years"
+  },
+  {
+   "id": "celia:16687",
+   "shelterId": "celia-canning-town",
+   "name": "Joey and Chester",
+   "url": "https://www.celiahammond.org/cat-list/joey-and-chester/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/JoeyandChester-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T09:50:05Z",
+   "_modified": "2026-12-18T09:50:05",
+   "ageMonths": 36,
+   "stage": "adult",
+   "sex": "M",
+   "blurb": "Joey and Chester are two lovely boys, both around 3 years old, who came to us as strays and have found a very special friendship…",
+   "_detail": {
+    "age": 36,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Joey and Chester are two lovely boys, both around 3 years old, who came to us as strays and have found a very special friendship…",
+    "notCat": false
+   },
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:blitzen",
+   "shelterId": "battersea",
+   "name": "Blitzen",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/blitzen",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xn6iHIAQ-thumb.webp?itok=BLLAzJAX",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 49,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
    },
    "firstSeen": "2026-12-18T09:37:48.436Z",
-   "ageText": "3 years"
+   "ageText": "4 years"
   },
   {
    "id": "battersea:cooper",
@@ -154,25 +397,6 @@
    },
    "firstSeen": "2026-12-17T19:45:14.047Z",
    "ageText": "4 years"
-  },
-  {
-   "id": "battersea:domino",
-   "shelterId": "battersea",
-   "name": "Domino",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/domino",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xanIAIAY-thumb.webp?itok=oWrZKDFS",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 15,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-17T19:45:14.047Z",
-   "ageText": "15 months"
   },
   {
    "id": "battersea:george",
@@ -213,30 +437,11 @@
    "ageText": "10 years"
   },
   {
-   "id": "battersea:snow-white",
-   "shelterId": "battersea",
-   "name": "Snow white",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snow-white",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000vpcVYIAY-thumb.webp?itok=N0iNVPrt",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 58,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-17T19:45:14.047Z",
-   "ageText": "4 years"
-  },
-  {
    "id": "battersea:aswad",
    "shelterId": "battersea",
    "name": "Aswad",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/aswad",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUM3yIAG-thumb.webp?itok=mbOTP_jC",
    "breed": "Domestic Short-hair",
    "ageMonths": 43,
    "stage": "adult",
@@ -255,7 +460,7 @@
    "shelterId": "battersea",
    "name": "Banana",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/banana",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUMGgIAO-thumb.webp?itok=FuLnSOpn",
    "breed": "Domestic Short-hair",
    "ageMonths": 155,
    "stage": "senior",
@@ -274,7 +479,7 @@
    "shelterId": "battersea",
    "name": "Fred wells",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/fred-wells",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUffyIAC-thumb.webp?itok=Jd9mCwaY",
    "breed": "Domestic Short-hair",
    "ageMonths": 61,
    "stage": "adult",
@@ -312,7 +517,7 @@
    "shelterId": "battersea",
    "name": "Kiana",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kiana",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yU8k8IAC-thumb.webp?itok=xSGvR1j0",
    "breed": "Domestic Short-hair",
    "ageMonths": 115,
    "stage": "adult",
@@ -331,7 +536,7 @@
    "shelterId": "battersea",
    "name": "Opal",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/opal",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUcq5IAC-thumb.webp?itok=23y-v8it",
    "breed": "Domestic Short-hair",
    "ageMonths": 30,
    "stage": "adult",
@@ -344,25 +549,6 @@
    },
    "firstSeen": "2026-12-17T13:07:17.076Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:pim",
-   "shelterId": "battersea",
-   "name": "Pim",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/pim",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000wUocNIAS-thumb.webp?itok=0eI9-IaA",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 23,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-17T13:07:17.076Z",
-   "ageText": "23 months"
   },
   {
    "id": "battersea:ren",
@@ -403,25 +589,6 @@
    "ageText": "3 years"
   },
   {
-   "id": "battersea:taz",
-   "shelterId": "battersea",
-   "name": "Taz",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/taz",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yNeK1IAK-thumb.webp?itok=NM6wSpiU",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 38,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-17T13:07:17.076Z",
-   "ageText": "3 years"
-  },
-  {
    "id": "battersea:ty",
    "shelterId": "battersea",
    "name": "Ty",
@@ -441,44 +608,6 @@
    "ageText": "15 months"
   },
   {
-   "id": "battersea:wellington",
-   "shelterId": "battersea",
-   "name": "Wellington",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wellington",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x1LqAIAU-thumb.webp?itok=JY9FpNm0",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 64,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-17T13:07:17.076Z",
-   "ageText": "5 years"
-  },
-  {
-   "id": "battersea:oregon",
-   "shelterId": "battersea",
-   "name": "Oregon",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/oregon",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xIQ3iIAG-thumb.webp?itok=X_hmZ-3M",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 33,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-16T17:15:21.931Z",
-   "ageText": "2 years"
-  },
-  {
    "id": "celia:16679",
    "shelterId": "celia-canning-town",
    "name": "Henrietta",
@@ -486,7 +615,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/IMG_1569-768x1016.webp",
    "reserved": false,
    "firstSeen": "2026-12-16T13:02:12Z",
-   "_modified": "2026-12-16T13:02:24",
+   "_modified": "2026-12-18T09:48:37",
    "ageMonths": 12.1,
    "stage": "adult",
    "sex": "F",
@@ -540,25 +669,6 @@
    },
    "firstSeen": "2026-12-16T05:57:29.240Z",
    "ageText": "7 years"
-  },
-  {
-   "id": "battersea:nomi",
-   "shelterId": "battersea",
-   "name": "Nomi",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/nomi",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPHo5IAG-thumb.webp?itok=A3rZK8X7",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 40,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "Your soon to be little shadow!",
-   "_detail": {
-    "sex": "M",
-    "blurb": "Your soon to be little shadow!"
-   },
-   "firstSeen": "2026-12-16T05:57:29.240Z",
-   "ageText": "3 years"
   },
   {
    "id": "celia:16663",
@@ -1179,7 +1289,7 @@
    "reserved": true,
    "firstSeen": "2026-11-25T16:29:46Z",
    "_modified": "2026-12-16T09:27:30",
-   "ageMonths": 7.7,
+   "ageMonths": 7.8,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Reserved Bow and Tinsel are two gorgeous 7-month-old siblings looking for a forever home together.",
@@ -1201,7 +1311,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:50:16Z",
    "_modified": "2026-11-25T15:50:16",
-   "ageMonths": 12.7,
+   "ageMonths": 12.8,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beatrice is a beautiful 1-year-old girl who is still finding her confidence and learning that the world isn't such a scary place.",
@@ -1223,7 +1333,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:48:10Z",
    "_modified": "2026-11-25T15:48:10",
-   "ageMonths": 10.7,
+   "ageMonths": 10.8,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Looking for a cat who will keep you entertained?",
@@ -1245,7 +1355,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:21:30Z",
    "_modified": "2026-11-25T15:21:30",
-   "ageMonths": 24.7,
+   "ageMonths": 24.8,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Stig and Harlem, a lovely mum and daughter pair looking for a special home together.",
@@ -1267,7 +1377,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T15:13:42Z",
    "_modified": "2026-11-25T15:13:42",
-   "ageMonths": 7.7,
+   "ageMonths": 7.8,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Piglet and Chickie are a lovely pair of 7-month-old brother and sister looking for a home together.",
@@ -1747,10 +1857,10 @@
    "shelterId": "celia-canning-town",
    "name": "Wesley-Anne",
    "url": "https://www.celiahammond.org/cat-list/wesley-anne/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/IMG_20261101_184613-768x636.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/IMG_20261217_163117-768x493.webp",
    "reserved": false,
    "firstSeen": "2026-11-02T14:29:08Z",
-   "_modified": "2026-11-02T14:29:08",
+   "_modified": "2026-12-18T10:00:31",
    "ageMonths": 13.5,
    "stage": "adult",
    "sex": "F",
@@ -2103,7 +2213,7 @@
    "reserved": false,
    "firstSeen": "2026-09-07T13:46:16Z",
    "_modified": "2026-11-30T12:15:41",
-   "ageMonths": 9.3,
+   "ageMonths": 9.4,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Basil and Buster are brothers who are six months old.",
@@ -2147,7 +2257,7 @@
    "reserved": false,
    "firstSeen": "2026-08-26T10:50:53Z",
    "_modified": "2026-11-25T15:18:53",
-   "ageMonths": 63.7,
+   "ageMonths": 63.8,
    "stage": "adult",
    "sex": "M",
    "blurb": "Donkey is a handsome 5-year-old boy looking for a loving new home after experiencing a very difficult year.",
@@ -2297,10 +2407,10 @@
    "shelterId": "celia-canning-town",
    "name": "Opal and Amber",
    "url": "https://www.celiahammond.org/cat-list/opal-and-amber/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/06/OpalandAmber-768x605.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/06/AmberandOpal-768x576.webp",
    "reserved": false,
    "firstSeen": "2026-06-01T08:43:37Z",
-   "_modified": "2026-06-01T08:43:37",
+   "_modified": "2026-12-18T09:53:45",
    "ageMonths": null,
    "stage": "unknown",
    "sex": "F",
