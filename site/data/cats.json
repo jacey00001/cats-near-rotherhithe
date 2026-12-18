@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T19:45:14.047Z",
+ "updatedAt": "2026-12-18T00:36:30.734Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 9,
    "status": "ok",
-   "lastOk": "2026-12-17T19:45:14.047Z"
+   "lastOk": "2026-12-18T00:36:30.734Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 55,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-17T19:45:14.047Z"
+   "lastOk": "2026-12-18T00:36:30.734Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-17T19:45:14.047Z"
+   "lastOk": "2026-12-18T00:36:30.734Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-17T19:45:14.047Z"
+   "lastOk": "2026-12-18T00:36:30.734Z"
   }
  ],
  "moreLinks": [
@@ -589,7 +589,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snowy",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xeWP6IAM-thumb.webp?itok=By5oAi3n",
    "breed": "Domestic Short-hair",
-   "ageMonths": 80,
+   "ageMonths": 81,
    "stage": "adult",
    "reserved": false,
    "sex": "F",
