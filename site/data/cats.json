@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:43:18.806Z",
+ "updatedAt": "2026-12-18T21:59:56.874Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -19,10 +19,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/lewisham/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 1.7,
-   "count": 39,
-   "kittens": 9,
+   "count": 46,
+   "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-18T17:43:18.806Z"
+   "lastOk": "2026-12-18T21:59:56.874Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-18T17:43:18.806Z"
+   "lastOk": "2026-12-18T21:59:56.874Z"
   },
   {
    "id": "cp-blackheath",
@@ -58,7 +58,7 @@
    "distanceMi": 2.8,
    "count": 1,
    "kittens": 0,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-18T17:43:18.806Z"
   },
   {
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-18T17:43:18.806Z"
+   "lastOk": "2026-12-18T21:59:56.874Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,160 @@
   }
  ],
  "cats": [
+  {
+   "id": "celia:16767",
+   "shelterId": "celia-lewisham",
+   "name": "Hattie",
+   "url": "https://www.celiahammond.org/cat-list/hattie/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Hattieweb2-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T21:42:24Z",
+   "_modified": "2026-12-18T21:42:24",
+   "ageMonths": 48,
+   "stage": "adult",
+   "sex": "F",
+   "blurb": "Hattie is a friendly 4 year female cat who is seeking a new home with a garden....",
+   "_detail": {
+    "age": 48,
+    "stageHint": "unknown",
+    "sex": "F",
+    "blurb": "Hattie is a friendly 4 year female cat who is seeking a new home with a garden....",
+    "notCat": false
+   },
+   "ageText": "4 years"
+  },
+  {
+   "id": "celia:16766",
+   "shelterId": "celia-lewisham",
+   "name": "Misso",
+   "url": "https://www.celiahammond.org/cat-list/misso/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/MissoASM-300x279.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T21:28:18Z",
+   "_modified": "2026-12-18T21:50:21",
+   "ageMonths": null,
+   "stage": "unknown",
+   "sex": "M",
+   "blurb": "Misso is a 4 year friendly large male cat who was handed in as an unwanted pet.",
+   "_detail": {
+    "age": null,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Misso is a 4 year friendly large male cat who was handed in as an unwanted pet.",
+    "notCat": false
+   },
+   "ageText": null
+  },
+  {
+   "id": "celia:16760",
+   "shelterId": "celia-lewisham",
+   "name": "Ren",
+   "url": "https://www.celiahammond.org/cat-list/ren/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/RenASM-273x300.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T21:21:48Z",
+   "_modified": "2026-12-18T21:21:48",
+   "ageMonths": 48,
+   "stage": "adult",
+   "sex": "M",
+   "blurb": "Ren is a shy 4 year old male cat who has come into our care after his owner was moving away.",
+   "_detail": {
+    "age": 48,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Ren is a shy 4 year old male cat who has come into our care after his owner was moving away.",
+    "notCat": false
+   },
+   "ageText": "4 years"
+  },
+  {
+   "id": "celia:16756",
+   "shelterId": "celia-lewisham",
+   "name": "Elf",
+   "url": "https://www.celiahammond.org/cat-list/elf/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Elfweb-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T21:11:16Z",
+   "_modified": "2026-12-18T21:11:16",
+   "ageMonths": null,
+   "stage": "unknown",
+   "sex": "M",
+   "blurb": "Elf was handed into us as a stray, he had been sleeping in a garden in New Cross for 6 weeks.",
+   "_detail": {
+    "age": null,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Elf was handed into us as a stray, he had been sleeping in a garden in New Cross for 6 weeks.",
+    "notCat": false
+   },
+   "ageText": null
+  },
+  {
+   "id": "celia:16750",
+   "shelterId": "celia-lewisham",
+   "name": "Lara",
+   "url": "https://www.celiahammond.org/cat-list/lara/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Laraweb1-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T20:42:09Z",
+   "_modified": "2026-12-18T20:42:09",
+   "ageMonths": 9,
+   "stage": "kitten",
+   "sex": "F",
+   "blurb": "Lara is a friendly 9 month old female cat who was handed in to us after her owner passed away and relatives who were allergic to…",
+   "_detail": {
+    "age": 9,
+    "stageHint": "unknown",
+    "sex": "F",
+    "blurb": "Lara is a friendly 9 month old female cat who was handed in to us after her owner passed away and relatives who were allergic to…",
+    "notCat": false
+   },
+   "ageText": "9 months"
+  },
+  {
+   "id": "celia:16746",
+   "shelterId": "celia-lewisham",
+   "name": "George",
+   "url": "https://www.celiahammond.org/cat-list/george/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Georgeweb2-e1797626008132-300x300.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T20:34:37Z",
+   "_modified": "2026-12-18T20:34:37",
+   "ageMonths": 36,
+   "stage": "adult",
+   "sex": "M",
+   "blurb": "George is a very friendly, cuddly approx 3 year old male cat.",
+   "_detail": {
+    "age": 36,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "George is a very friendly, cuddly approx 3 year old male cat.",
+    "notCat": false
+   },
+   "ageText": "3 years"
+  },
+  {
+   "id": "celia:16740",
+   "shelterId": "celia-lewisham",
+   "name": "Charlie and Shadow",
+   "url": "https://www.celiahammond.org/cat-list/charlie-and-shadow/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/ShadowandCharlieweb-e1797625118922-768x684.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-18T20:19:18Z",
+   "_modified": "2026-12-18T20:19:18",
+   "ageMonths": null,
+   "stage": "unknown",
+   "sex": null,
+   "blurb": "Shadow and Charlie are a pair of friendly young cats who are seeking a new home together.",
+   "_detail": {
+    "age": null,
+    "stageHint": "unknown",
+    "sex": null,
+    "blurb": "Shadow and Charlie are a pair of friendly young cats who are seeking a new home together.",
+    "notCat": false
+   },
+   "ageText": null
+  },
   {
    "id": "battersea:kai",
    "shelterId": "battersea",
@@ -867,10 +1021,10 @@
    "shelterId": "celia-lewisham",
    "name": "Squeak",
    "url": "https://www.celiahammond.org/cat-list/squeak/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Squeakweb-300x300.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/squeakweb2-290x300.webp",
    "reserved": false,
    "firstSeen": "2026-12-09T13:12:27Z",
-   "_modified": "2026-12-09T13:12:27",
+   "_modified": "2026-12-18T21:15:25",
    "ageMonths": null,
    "stage": "adult",
    "sex": "M",
@@ -914,7 +1068,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Peachesweb-e1796762225220-285x300.webp",
    "reserved": false,
    "firstSeen": "2026-12-08T20:38:25Z",
-   "_modified": "2026-12-08T20:38:25",
+   "_modified": "2026-12-18T20:12:12",
    "ageMonths": 12.3,
    "stage": "adult",
    "sex": "F",
@@ -1131,10 +1285,10 @@
    "shelterId": "celia-lewisham",
    "name": "Pat",
    "url": "https://www.celiahammond.org/cat-list/pat/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/PatASM-768x557.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Patweb2-768x576.webp",
    "reserved": false,
    "firstSeen": "2026-12-05T13:04:54Z",
-   "_modified": "2026-12-05T13:04:54",
+   "_modified": "2026-12-18T21:23:54",
    "ageMonths": null,
    "stage": "adult",
    "sex": "F",
@@ -1263,19 +1417,19 @@
    "shelterId": "celia-lewisham",
    "name": "Maximillian",
    "url": "https://www.celiahammond.org/cat-list/maximillian/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/MaximillianASM-768x501.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/Maximillianweb1-e1797625266263-768x708.webp",
    "reserved": false,
    "firstSeen": "2026-11-25T19:22:07Z",
-   "_modified": "2026-11-25T19:22:07",
+   "_modified": "2026-12-18T20:25:22",
    "ageMonths": null,
    "stage": "adult",
    "sex": "M",
-   "blurb": "Maximillian was found abandoned in a cat carrier in a car park in Brockley.",
+   "blurb": "Maximillian is a young adult male Bengal cat, he was found abandoned in a cat carrier in a car park in Brockley.",
    "_detail": {
     "age": null,
     "stageHint": "adult",
     "sex": "M",
-    "blurb": "Maximillian was found abandoned in a cat carrier in a car park in Brockley.",
+    "blurb": "Maximillian is a young adult male Bengal cat, he was found abandoned in a cat carrier in a car park in Brockley.",
     "notCat": false
    },
    "ageText": null
@@ -1729,7 +1883,7 @@
    "reserved": false,
    "firstSeen": "2026-11-10T18:02:31Z",
    "_modified": "2026-11-10T18:02:31",
-   "ageMonths": 6.2,
+   "ageMonths": 6.3,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Luka and Fairy are two lovely 5-month-old girls looking for a home together.",
@@ -1747,10 +1901,10 @@
    "shelterId": "celia-lewisham",
    "name": "Roberto",
    "url": "https://www.celiahammond.org/cat-list/roberto-found-se13/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/RobertoASM-e1794254029706-768x768.webp",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/Robertoweb3-768x576.webp",
    "reserved": false,
    "firstSeen": "2026-11-09T19:55:25Z",
-   "_modified": "2026-11-27T10:08:57",
+   "_modified": "2026-12-18T20:45:55",
    "ageMonths": null,
    "stage": "unknown",
    "sex": "M",
