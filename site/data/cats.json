@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T05:14:32.243Z",
+ "updatedAt": "2026-12-19T12:09:39.254Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 46,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-19T05:14:32.243Z"
+   "lastOk": "2026-12-19T12:09:39.254Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-19T05:14:32.243Z"
+   "lastOk": "2026-12-19T12:09:39.254Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-19T05:14:32.243Z"
+   "lastOk": "2026-12-19T12:09:39.254Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-19T05:14:32.243Z"
+   "lastOk": "2026-12-19T12:09:39.254Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,44 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:nomi",
+   "shelterId": "battersea",
+   "name": "Nomi",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/nomi",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPHo5IAG-thumb.webp?itok=A3rZK8X7",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 40,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Your soon to be little shadow!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Your soon to be little shadow!"
+   },
+   "firstSeen": "2026-12-19T12:09:39.254Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:tilly",
+   "shelterId": "battersea",
+   "name": "Tilly",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tilly",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 169,
+   "stage": "senior",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-19T12:09:39.254Z",
+   "ageText": "14 years"
+  },
   {
    "id": "celia:16767",
    "shelterId": "celia-lewisham",
@@ -128,16 +166,16 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/MissoASM-300x279.webp",
    "reserved": false,
    "firstSeen": "2026-12-18T21:28:18Z",
-   "_modified": "2026-12-18T21:50:21",
+   "_modified": "2026-12-19T09:11:55",
    "ageMonths": null,
    "stage": "unknown",
    "sex": "M",
-   "blurb": "Misso is a 4 year friendly large male cat who was handed in as an unwanted pet.",
+   "blurb": "Misso is a 1 year friendly large male cat who was handed in as an unwanted pet.",
    "_detail": {
     "age": null,
     "stageHint": "unknown",
     "sex": "M",
-    "blurb": "Misso is a 4 year friendly large male cat who was handed in as an unwanted pet.",
+    "blurb": "Misso is a 1 year friendly large male cat who was handed in as an unwanted pet.",
     "notCat": false
    },
    "ageText": null
@@ -365,25 +403,6 @@
    },
    "firstSeen": "2026-12-18T17:43:18.806Z",
    "ageText": "6 years"
-  },
-  {
-   "id": "battersea:tariq",
-   "shelterId": "battersea",
-   "name": "Tariq",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tariq",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xhYneIAE-thumb.webp?itok=hf6kC_Bh",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 36,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home.",
-   "_detail": {
-    "sex": "M",
-    "blurb": "With a name meaning \"morning star\", Tariq is sure to make a shining addition to his new home."
-   },
-   "firstSeen": "2026-12-18T17:43:18.806Z",
-   "ageText": "3 years"
   },
   {
    "id": "battersea:wallace",
@@ -732,7 +751,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 36,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "F",
    "blurb": "This delicious lady can be a bit shy when you first meet her but it doesn't take long for her to make friends.",
    "_detail": {
@@ -864,25 +883,6 @@
    },
    "firstSeen": "2026-12-14T14:07:20.581Z",
    "ageText": "12 years"
-  },
-  {
-   "id": "battersea:snowy",
-   "shelterId": "battersea",
-   "name": "Snowy",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snowy",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xeWP6IAM-thumb.webp?itok=By5oAi3n",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 81,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "This little lady loves 2 things; cuddles and food!",
-   "_detail": {
-    "sex": "F",
-    "blurb": "This little lady loves 2 things; cuddles and food!"
-   },
-   "firstSeen": "2026-12-13T21:38:58.200Z",
-   "ageText": "6 years"
   },
   {
    "id": "celia:16622",
@@ -1046,7 +1046,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Ursulaweb-209x300.webp",
    "reserved": false,
    "firstSeen": "2026-12-09T10:26:01Z",
-   "_modified": "2026-12-14T10:47:04",
+   "_modified": "2026-12-19T09:49:34",
    "ageMonths": null,
    "stage": "kitten",
    "sex": "mixed",
@@ -1135,7 +1135,7 @@
    "reserved": false,
    "firstSeen": "2026-12-08T20:22:08Z",
    "_modified": "2026-12-08T20:22:25",
-   "ageMonths": 1.7,
+   "ageMonths": 1.8,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Friendly mother cat with three x six week old kittens currently in the care of one of our volunteer foster homes.",
@@ -1157,7 +1157,7 @@
    "reserved": false,
    "firstSeen": "2026-12-08T20:11:03Z",
    "_modified": "2026-12-08T20:11:03",
-   "ageMonths": 36.3,
+   "ageMonths": 36.4,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Athena (black female with distinctive white heart shape on her chest) and Stripe (white/black male) have come into our care after…",
@@ -1355,7 +1355,7 @@
    "reserved": false,
    "firstSeen": "2026-12-02T15:27:07Z",
    "_modified": "2026-12-10T13:11:14",
-   "ageMonths": 12.5,
+   "ageMonths": 12.6,
    "stage": "adult",
    "sex": "M",
    "blurb": "Meet Hammer, a sweet little boy of around one year old who is hoping to find a loving home of his own.",
@@ -1619,7 +1619,7 @@
    "reserved": false,
    "firstSeen": "2026-11-23T11:25:48Z",
    "_modified": "2026-11-25T16:47:30",
-   "ageMonths": 48.8,
+   "ageMonths": 48.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Looking for an office assistant who doubles up as a professional lap warmer?",
@@ -2056,9 +2056,9 @@
    "name": "Minnie",
    "url": "https://www.celiahammond.org/cat-list/minnie/",
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/10/Minnieweb3-768x576.webp",
-   "reserved": true,
+   "reserved": false,
    "firstSeen": "2026-10-30T22:24:19Z",
-   "_modified": "2026-11-25T18:03:23",
+   "_modified": "2026-12-19T09:50:11",
    "ageMonths": 205.6,
    "stage": "senior",
    "sex": "F",
@@ -2257,7 +2257,7 @@
    "reserved": false,
    "firstSeen": "2026-09-23T15:15:33Z",
    "_modified": "2026-09-23T15:15:33",
-   "ageMonths": 14.8,
+   "ageMonths": 14.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Tilly is a beautiful 1-year-old black and white girl who is looking for a loving home of her own.",
@@ -2279,7 +2279,7 @@
    "reserved": false,
    "firstSeen": "2026-09-23T14:55:36Z",
    "_modified": "2026-09-23T14:55:51",
-   "ageMonths": 26.8,
+   "ageMonths": 26.9,
    "stage": "adult",
    "sex": "M",
    "blurb": "Ozzy is a handsome 2-year-old black and white boy with a whole lot of love to give.",
@@ -2323,7 +2323,7 @@
    "reserved": false,
    "firstSeen": "2026-09-14T09:29:43Z",
    "_modified": "2026-09-14T09:29:43",
-   "ageMonths": 27.1,
+   "ageMonths": 27.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Jessy and Ketty are two sweet sisters, around two years old, who are looking for a new home together.",
