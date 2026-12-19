@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:59:56.874Z",
+ "updatedAt": "2026-12-19T05:14:32.243Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 46,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-18T21:59:56.874Z"
+   "lastOk": "2026-12-19T05:14:32.243Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-18T21:59:56.874Z"
+   "lastOk": "2026-12-19T05:14:32.243Z"
   },
   {
    "id": "cp-blackheath",
@@ -58,8 +58,8 @@
    "distanceMi": 2.8,
    "count": 1,
    "kittens": 0,
-   "status": "stale",
-   "lastOk": "2026-12-18T17:43:18.806Z"
+   "status": "ok",
+   "lastOk": "2026-12-19T05:14:32.243Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-18T21:59:56.874Z"
+   "lastOk": "2026-12-19T05:14:32.243Z"
   }
  ],
  "moreLinks": [
@@ -1949,7 +1949,7 @@
    "reserved": false,
    "firstSeen": "2026-11-04T20:59:35Z",
    "_modified": "2026-11-04T20:59:35",
-   "ageMonths": 25.4,
+   "ageMonths": 25.5,
    "stage": "adult",
    "sex": "M",
    "blurb": "Alex and Ali are a pair of approx 2 year old brothers seeking a suitable outdoor home such as at a farm, stables, small holding…",
@@ -2433,7 +2433,7 @@
    "reserved": false,
    "firstSeen": "2026-08-05T15:52:49Z",
    "_modified": "2026-08-05T15:52:49",
-   "ageMonths": 16.4,
+   "ageMonths": 16.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "Kicia is a lovely 1-year-old girl who came into our care after her owners sadly moved away and left her behind.",
@@ -2444,7 +2444,7 @@
     "blurb": "Kicia is a lovely 1-year-old girl who came into our care after her owners sadly moved away and left her behind.",
     "notCat": false
    },
-   "ageText": "16 months"
+   "ageText": "17 months"
   },
   {
    "id": "celia:14713",
@@ -2455,7 +2455,7 @@
    "reserved": false,
    "firstSeen": "2026-08-05T15:44:24Z",
    "_modified": "2026-08-05T15:44:24",
-   "ageMonths": 16.4,
+   "ageMonths": 16.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cleo Cake and Buskins are a beautiful pair of girls, around a year old, who are looking for a loving home together.",
@@ -2466,7 +2466,7 @@
     "blurb": "Cleo Cake and Buskins are a beautiful pair of girls, around a year old, who are looking for a loving home together.",
     "notCat": false
    },
-   "ageText": "16 months"
+   "ageText": "17 months"
   },
   {
    "id": "celia:14504",
@@ -2609,7 +2609,7 @@
    "reserved": true,
    "firstSeen": "2026-05-21T09:43:17Z",
    "_modified": "2026-12-14T10:45:13",
-   "ageMonths": 66.9,
+   "ageMonths": 67,
    "stage": "adult",
    "sex": "M",
    "blurb": "Jackson came into our care as a stray unneutered male cat suffering with a few scratch wounds.",
