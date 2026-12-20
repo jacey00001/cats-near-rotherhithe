@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:19:38.304Z",
+ "updatedAt": "2026-12-20T05:01:49.115Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 46,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-19T21:19:38.304Z"
+   "lastOk": "2026-12-20T05:01:49.115Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-19T21:19:38.304Z"
+   "lastOk": "2026-12-20T05:01:49.115Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-19T21:19:38.304Z"
+   "lastOk": "2026-12-20T05:01:49.115Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-19T21:19:38.304Z"
+   "lastOk": "2026-12-20T05:01:49.115Z"
   }
  ],
  "moreLinks": [
@@ -473,7 +473,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T13:39:29Z",
    "_modified": "2026-12-18T13:39:29",
-   "ageMonths": 168,
+   "ageMonths": 168.1,
    "stage": "senior",
    "sex": "M",
    "blurb": "Billy is a 14 year old male cat who is in need of a new home after his elderly owner could no longer care for him.",
@@ -517,7 +517,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T09:52:15Z",
    "_modified": "2026-12-18T09:52:15",
-   "ageMonths": 84,
+   "ageMonths": 84.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Zanna, our lovely, cuddly girl who is on the hunt for her very own lap to call home!",
@@ -539,7 +539,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T09:50:05Z",
    "_modified": "2026-12-18T09:50:05",
-   "ageMonths": 36,
+   "ageMonths": 36.1,
    "stage": "adult",
    "sex": "M",
    "blurb": "Joey and Chester are two lovely boys, both around 3 years old, who came to us as strays and have found a very special friendship…",
@@ -852,7 +852,7 @@
    "reserved": false,
    "firstSeen": "2026-12-15T11:36:29Z",
    "_modified": "2026-12-15T11:36:29",
-   "ageMonths": 24.1,
+   "ageMonths": 24.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Elsie is a stunningly pretty girl, around two years old, who came into our care after being found living as a stray.",
@@ -2059,7 +2059,7 @@
    "reserved": false,
    "firstSeen": "2026-10-30T22:24:19Z",
    "_modified": "2026-12-19T09:50:11",
-   "ageMonths": 205.6,
+   "ageMonths": 205.7,
    "stage": "senior",
    "sex": "F",
    "blurb": "Minnie is a friendly 17 year old cat who was previously adopted from ourselves in 2022 but has sadly been returned to us after…",
@@ -2125,7 +2125,7 @@
    "reserved": true,
    "firstSeen": "2026-10-30T21:07:18Z",
    "_modified": "2026-12-06T14:24:40",
-   "ageMonths": 145.6,
+   "ageMonths": 145.7,
    "stage": "senior",
    "sex": "M",
    "blurb": "Vinnie is an approximately 12 year old friendly male cat.",
@@ -2213,7 +2213,7 @@
    "reserved": false,
    "firstSeen": "2026-10-03T13:29:34Z",
    "_modified": "2026-11-25T15:54:57",
-   "ageMonths": 26.5,
+   "ageMonths": 26.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cloud is a beautiful 2-year-old neutered female who is looking for her forever home.",
@@ -2235,7 +2235,7 @@
    "reserved": false,
    "firstSeen": "2026-09-30T09:38:13Z",
    "_modified": "2026-09-30T09:38:13",
-   "ageMonths": 74.6,
+   "ageMonths": 74.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Kitty and her daughter Parsnip are sadly in need of a new home as a result of a family member developing a severe cat allergy.",
@@ -2301,7 +2301,7 @@
    "reserved": false,
    "firstSeen": "2026-09-21T09:53:23Z",
    "_modified": "2026-09-21T09:53:23",
-   "ageMonths": 26.9,
+   "ageMonths": 27,
    "stage": "adult",
    "sex": "F",
    "blurb": "Jemima is a very pretty 2-year-old girl with a sweet and affectionate nature.",
@@ -2653,7 +2653,7 @@
    "reserved": false,
    "firstSeen": "2026-03-16T11:10:01Z",
    "_modified": "2026-03-19T11:30:30",
-   "ageMonths": 33.1,
+   "ageMonths": 33.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Wallis is an approximately 2-year-old neutered female who is searching for a patient and understanding home.",
@@ -2741,7 +2741,7 @@
    "reserved": false,
    "firstSeen": "2026-01-08T13:33:55Z",
    "_modified": "2026-01-08T13:33:55",
-   "ageMonths": 47.3,
+   "ageMonths": 47.4,
    "stage": "adult",
    "sex": "M",
    "blurb": "Dido and Michlu are a bonded pair looking for a new home together.",
