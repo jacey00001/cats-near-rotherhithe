@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:18:38.587Z",
+ "updatedAt": "2026-12-20T19:20:24.916Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -20,9 +20,9 @@
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 1.7,
    "count": 44,
-   "kittens": 10,
+   "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-20T12:18:38.587Z"
+   "lastOk": "2026-12-20T19:20:24.916Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-20T12:18:38.587Z"
+   "lastOk": "2026-12-20T19:20:24.916Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-20T12:18:38.587Z"
+   "lastOk": "2026-12-20T19:20:24.916Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-20T12:18:38.587Z"
+   "lastOk": "2026-12-20T19:20:24.916Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,107 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:khabib",
+   "shelterId": "battersea",
+   "name": "Khabib",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/khabib",
+   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 41,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "This fantastic girlie was initially worried when she first arrived but is now ready to find her new family for the holiday season!",
+   "_detail": {
+    "sex": "F",
+    "blurb": "This fantastic girlie was initially worried when she first arrived but is now ready to find her new family for the holiday season!"
+   },
+   "firstSeen": "2026-12-20T19:20:24.916Z",
+   "ageText": "3 years"
+  },
+  {
+   "id": "battersea:ren",
+   "shelterId": "battersea",
+   "name": "Ren",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ren",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPgj8IAC-thumb.webp?itok=Euc6KDGL",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 78,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-20T19:20:24.916Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:snowy",
+   "shelterId": "battersea",
+   "name": "Snowy",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snowy",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xeWP6IAM-thumb.webp?itok=By5oAi3n",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 81,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "This little lady loves 2 things; cuddles and food!",
+   "_detail": {
+    "sex": "F",
+    "blurb": "This little lady loves 2 things; cuddles and food!"
+   },
+   "firstSeen": "2026-12-20T19:20:24.916Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "celia:16780",
+   "shelterId": "celia-lewisham",
+   "name": "Prince Boo",
+   "url": "https://www.celiahammond.org/cat-list/prince-boo/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/PrinceBooweb2-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-20T18:48:00Z",
+   "_modified": "2026-12-20T18:48:00",
+   "ageMonths": 108,
+   "stage": "adult",
+   "sex": "M",
+   "blurb": "Prince Boo is a friendly 9 year old male cat.",
+   "_detail": {
+    "age": 108,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Prince Boo is a friendly 9 year old male cat.",
+    "notCat": false
+   },
+   "ageText": "9 years"
+  },
+  {
+   "id": "celia:16778",
+   "shelterId": "celia-lewisham",
+   "name": "Rupert",
+   "url": "https://www.celiahammond.org/cat-list/rupert/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Rupertweb1-768x576.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-20T18:40:14Z",
+   "_modified": "2026-12-20T18:40:14",
+   "ageMonths": 9,
+   "stage": "kitten",
+   "sex": "M",
+   "blurb": "Rupert is a gentle, friendly male cat, 5 years and 9 months old who has sadly come into our care after his owner passed away.",
+   "_detail": {
+    "age": 9,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Rupert is a gentle, friendly male cat, 5 years and 9 months old who has sadly come into our care after his owner passed away.",
+    "notCat": false
+   },
+   "ageText": "9 months"
+  },
   {
    "id": "battersea:maysilee",
    "shelterId": "battersea",
@@ -198,7 +299,7 @@
    "shelterId": "battersea",
    "name": "Tilly",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tilly",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yaSsrIAE-thumb.webp?itok=4wXNghsY",
    "breed": "Domestic Short-hair",
    "ageMonths": 169,
    "stage": "senior",
@@ -262,9 +363,9 @@
    "name": "Ren",
    "url": "https://www.celiahammond.org/cat-list/ren/",
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/RenASM-273x300.webp",
-   "reserved": false,
+   "reserved": true,
    "firstSeen": "2026-12-18T21:21:48Z",
-   "_modified": "2026-12-18T21:21:48",
+   "_modified": "2026-12-20T17:36:27",
    "ageMonths": 48.1,
    "stage": "adult",
    "sex": "M",
@@ -350,9 +451,9 @@
    "name": "Charlie and Shadow",
    "url": "https://www.celiahammond.org/cat-list/charlie-and-shadow/",
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/ShadowandCharlieweb-e1797625118922-768x684.webp",
-   "reserved": false,
+   "reserved": true,
    "firstSeen": "2026-12-18T20:19:18Z",
-   "_modified": "2026-12-18T20:19:18",
+   "_modified": "2026-12-20T17:37:26",
    "ageMonths": null,
    "stage": "unknown",
    "sex": null,
@@ -367,25 +468,6 @@
    "ageText": null
   },
   {
-   "id": "battersea:kai",
-   "shelterId": "battersea",
-   "name": "Kai",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/kai",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xkhw8IAA-thumb.webp?itok=5oR9y9Rz",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 22,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-18T17:43:18.806Z",
-   "ageText": "22 months"
-  },
-  {
    "id": "battersea:pepper",
    "shelterId": "battersea",
    "name": "Pepper",
@@ -394,7 +476,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 80,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "F",
    "blurb": null,
    "_detail": {
@@ -675,7 +757,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 155,
    "stage": "senior",
-   "reserved": true,
+   "reserved": false,
    "sex": "F",
    "blurb": null,
    "_detail": {
@@ -747,7 +829,7 @@
    "shelterId": "battersea",
    "name": "Opal",
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/opal",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUcq5IAC-thumb.webp?itok=23y-v8it",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000ya6sPIAQ-thumb.webp?itok=dBnxvCez",
    "breed": "Domestic Short-hair",
    "ageMonths": 30,
    "stage": "adult",
@@ -760,25 +842,6 @@
    },
    "firstSeen": "2026-12-17T13:07:17.076Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:ty",
-   "shelterId": "battersea",
-   "name": "Ty",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ty",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPkwTIAS-thumb.webp?itok=2_X6Zt4c",
-   "breed": "British Longhair",
-   "ageMonths": 15,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": "This handsome tabby boy is ready to find his new home.",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This handsome tabby boy is ready to find his new home."
-   },
-   "firstSeen": "2026-12-17T13:07:17.076Z",
-   "ageText": "15 months"
   },
   {
    "id": "celia:16679",
@@ -823,25 +886,6 @@
     "notCat": false
    },
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:figgy-pudding",
-   "shelterId": "battersea",
-   "name": "Figgy pudding",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/figgy-pudding",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xSzTBIA0-thumb.webp?itok=sneo45u4",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 90,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-16T05:57:29.240Z",
-   "ageText": "7 years"
   },
   {
    "id": "celia:16663",
@@ -1017,28 +1061,6 @@
    "ageText": "6 months"
   },
   {
-   "id": "celia:16585",
-   "shelterId": "celia-lewisham",
-   "name": "Squeak",
-   "url": "https://www.celiahammond.org/cat-list/squeak/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/squeakweb2-290x300.webp",
-   "reserved": false,
-   "firstSeen": "2026-12-09T13:12:27Z",
-   "_modified": "2026-12-18T21:15:25",
-   "ageMonths": null,
-   "stage": "adult",
-   "sex": "M",
-   "blurb": "Squeak is a young male cat who was living on the communal stairway of a block of flats in SE6.",
-   "_detail": {
-    "age": null,
-    "stageHint": "adult",
-    "sex": "M",
-    "blurb": "Squeak is a young male cat who was living on the communal stairway of a block of flats in SE6.",
-    "notCat": false
-   },
-   "ageText": null
-  },
-  {
    "id": "celia:16576",
    "shelterId": "celia-lewisham",
    "name": "Ursula and kittens",
@@ -1059,28 +1081,6 @@
     "notCat": false
    },
    "ageText": null
-  },
-  {
-   "id": "celia:16574",
-   "shelterId": "celia-lewisham",
-   "name": "Peaches and Serena",
-   "url": "https://www.celiahammond.org/cat-list/peaches-and-serena/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Peachesweb-e1796762225220-285x300.webp",
-   "reserved": false,
-   "firstSeen": "2026-12-08T20:38:25Z",
-   "_modified": "2026-12-18T20:12:12",
-   "ageMonths": 12.4,
-   "stage": "adult",
-   "sex": "F",
-   "blurb": "Friendly 1 year old black female and friendly 6 month old black kitten.",
-   "_detail": {
-    "age": 12,
-    "stageHint": "kitten",
-    "sex": "F",
-    "blurb": "Friendly 1 year old black female and friendly 6 month old black kitten.",
-    "notCat": false
-   },
-   "ageText": "12 months"
   },
   {
    "id": "celia:16572",
@@ -1286,9 +1286,9 @@
    "name": "Pat",
    "url": "https://www.celiahammond.org/cat-list/pat/",
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Patweb2-768x576.webp",
-   "reserved": false,
+   "reserved": true,
    "firstSeen": "2026-12-05T13:04:54Z",
-   "_modified": "2026-12-18T21:23:54",
+   "_modified": "2026-12-20T17:35:19",
    "ageMonths": null,
    "stage": "adult",
    "sex": "F",
@@ -1707,7 +1707,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T15:06:42Z",
    "_modified": "2026-11-25T18:01:04",
-   "ageMonths": 4,
+   "ageMonths": 4.1,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Sam (tabby) and Dougie (white/black) are approx 3 month old brothers and Pawticia is their approx 3 months old cousin.",
@@ -1729,7 +1729,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T14:47:22Z",
    "_modified": "2026-12-05T12:52:48",
-   "ageMonths": 37,
+   "ageMonths": 37.1,
    "stage": "adult",
    "sex": "M",
    "blurb": "Teddy is a friendly male cat approx 2-3 years old who was brought to us as a stray after he kept breaking into peoples homes in…",
@@ -1751,7 +1751,7 @@
    "reserved": true,
    "firstSeen": "2026-11-18T13:24:04Z",
    "_modified": "2026-12-14T10:42:49",
-   "ageMonths": 37,
+   "ageMonths": 37.1,
    "stage": "adult",
    "sex": "M",
    "blurb": "Monty is a very friendly approx 3 year male cat who came to us as a stray with a very nasty wound on the back of his neck.",
@@ -1839,7 +1839,7 @@
    "reserved": false,
    "firstSeen": "2026-11-12T11:30:27Z",
    "_modified": "2026-11-12T14:35:51",
-   "ageMonths": 49.2,
+   "ageMonths": 49.3,
    "stage": "adult",
    "sex": "M",
    "blurb": "Jersey, 4 years old, is looking for a warm and loving home!",
@@ -1905,7 +1905,7 @@
    "reserved": false,
    "firstSeen": "2026-11-09T12:44:33Z",
    "_modified": "2026-11-09T12:44:33",
-   "ageMonths": 13.3,
+   "ageMonths": 13.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beautiful Daniella is just over a year old and is yet another young mum who found herself pregnant and seemingly abandoned, with…",
@@ -1971,7 +1971,7 @@
    "reserved": false,
    "firstSeen": "2026-11-03T10:44:03Z",
    "_modified": "2026-11-03T10:44:03",
-   "ageMonths": 25.5,
+   "ageMonths": 25.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Southwold! Sweet Southwold is a lovely young girl of approximately two years old who was found living in a garden alongside…",
@@ -2323,7 +2323,7 @@
    "reserved": true,
    "firstSeen": "2026-09-09T15:56:55Z",
    "_modified": "2026-11-02T14:39:07",
-   "ageMonths": 39.3,
+   "ageMonths": 39.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "ON HOLD Peppermint Patti is a beautiful 3-year-old neutered girl who is searching for her forever home.",
@@ -2763,7 +2763,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:55:49Z",
    "_modified": "2026-03-30T09:30:41",
-   "ageMonths": 31.2,
+   "ageMonths": 31.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically give birth to two litter of kittens, the first litter in Spring and the second in late…",
@@ -2807,7 +2807,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:28:30Z",
    "_modified": "2026-03-30T09:32:36",
-   "ageMonths": 31.2,
+   "ageMonths": 31.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically have two litters a year, Spring and Summer.",
