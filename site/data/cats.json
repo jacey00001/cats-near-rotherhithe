@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T00:24:08.417Z",
+ "updatedAt": "2026-12-21T10:36:31.197Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-21T00:24:08.417Z"
+   "lastOk": "2026-12-21T10:36:31.197Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-21T00:24:08.417Z"
+   "lastOk": "2026-12-21T10:36:31.197Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-21T00:24:08.417Z"
+   "lastOk": "2026-12-21T10:36:31.197Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-21T00:24:08.417Z"
+   "lastOk": "2026-12-21T10:36:31.197Z"
   }
  ],
  "moreLinks": [
@@ -99,6 +99,25 @@
  ],
  "cats": [
   {
+   "id": "battersea:tarka-dhal",
+   "shelterId": "battersea",
+   "name": "Tarka dhal",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/tarka-dhal",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000wcJWYIA2-thumb.webp?itok=OhKzTIFf",
+   "breed": "Bengal",
+   "ageMonths": 108,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": "If you are looking for a mild and creamy lap cat, Tarka Dhal is definitely not on the menu!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "If you are looking for a mild and creamy lap cat, Tarka Dhal is definitely not on the menu!"
+   },
+   "firstSeen": "2026-12-21T10:36:31.197Z",
+   "ageText": "9 years"
+  },
+  {
    "id": "battersea:khabib",
    "shelterId": "battersea",
    "name": "Khabib",
@@ -116,25 +135,6 @@
    },
    "firstSeen": "2026-12-20T19:20:24.916Z",
    "ageText": "3 years"
-  },
-  {
-   "id": "battersea:ren",
-   "shelterId": "battersea",
-   "name": "Ren",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ren",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPgj8IAC-thumb.webp?itok=Euc6KDGL",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 78,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-20T19:20:24.916Z",
-   "ageText": "6 years"
   },
   {
    "id": "battersea:snowy",
@@ -852,7 +852,7 @@
    "reserved": false,
    "firstSeen": "2026-12-16T13:02:12Z",
    "_modified": "2026-12-18T09:48:37",
-   "ageMonths": 12.1,
+   "ageMonths": 12.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Henrietta is a beautiful 1-year-old black female looking for her forever home.",
@@ -874,7 +874,7 @@
    "reserved": false,
    "firstSeen": "2026-12-16T13:00:12Z",
    "_modified": "2026-12-16T13:00:12",
-   "ageMonths": 24.1,
+   "ageMonths": 24.2,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Bojana (2 years old) and her son Oyster (6 months old) are looking for a loving new indoor home together.",
@@ -937,7 +937,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:29:27Z",
    "_modified": "2026-12-10T14:22:10",
-   "ageMonths": 10.3,
+   "ageMonths": 10.4,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Meet Regency, a lovely ten-month-old girl who is looking for a loving home of her own.",
@@ -959,7 +959,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:24:54Z",
    "_modified": "2026-12-10T13:24:54",
-   "ageMonths": 60.3,
+   "ageMonths": 60.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Picture Perfect Petra!",
@@ -981,7 +981,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:23:12Z",
    "_modified": "2026-12-10T13:23:12",
-   "ageMonths": 4.3,
+   "ageMonths": 4.4,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Introducing Mac and her lovely mum, Cheese!",
@@ -1003,7 +1003,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:08:39Z",
    "_modified": "2026-12-10T13:11:57",
-   "ageMonths": 48.3,
+   "ageMonths": 48.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Tia Maria, a gorgeous four-year-old girl who came into our care after living as a garden stray.",
@@ -1025,7 +1025,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:07:15Z",
    "_modified": "2026-12-10T13:07:15",
-   "ageMonths": 3.3,
+   "ageMonths": 3.4,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Meet Maxine and Sugarplum, two gorgeous young tabby girls who are still finding their feet and learning that humans might not be…",
@@ -1047,7 +1047,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:01:19Z",
    "_modified": "2026-12-10T13:01:19",
-   "ageMonths": 6.3,
+   "ageMonths": 6.4,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Meet Peter Rabbit and his sister Cotton Tail, two gorgeous six-month-old kittens who are looking for a special home together.",
@@ -1179,7 +1179,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T13:52:24Z",
    "_modified": "2026-12-07T13:52:24",
-   "ageMonths": 7.4,
+   "ageMonths": 7.5,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Trio of friendly seven month siblings (two male and one female) who have come in to our care after their owner moved abroad.",
@@ -1190,7 +1190,7 @@
     "blurb": "Trio of friendly seven month siblings (two male and one female) who have come in to our care after their owner moved abroad.",
     "notCat": false
    },
-   "ageText": "7 months"
+   "ageText": "8 months"
   },
   {
    "id": "celia:16531",
@@ -1201,7 +1201,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:33:27Z",
    "_modified": "2026-12-07T10:33:46",
-   "ageMonths": 24.4,
+   "ageMonths": 24.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "Tara and Stormy are a very special mother and daughter duo looking for a loving home together.",
@@ -1223,7 +1223,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:28:02Z",
    "_modified": "2026-12-07T10:28:02",
-   "ageMonths": 48.4,
+   "ageMonths": 48.5,
    "stage": "adult",
    "sex": "M",
    "blurb": "Alfie is a handsome boy of around 4 years old who spent the last 2 years living as a stray before coming into our care.",
@@ -1245,7 +1245,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:26:46Z",
    "_modified": "2026-12-07T10:26:46",
-   "ageMonths": 60.4,
+   "ageMonths": 60.5,
    "stage": "adult",
    "sex": "M",
    "blurb": "Peter is a lovely 5-year-old boy who is ready to leave his days as a stray behind and find a home where he can finally settle…",
@@ -1333,7 +1333,7 @@
    "reserved": false,
    "firstSeen": "2026-12-04T15:04:32Z",
    "_modified": "2026-12-04T15:04:32",
-   "ageMonths": 36.5,
+   "ageMonths": 36.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Davina is a 2–3-year-old girl who has sadly had a rather unsettled start to life.",
@@ -1553,7 +1553,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T11:45:24Z",
    "_modified": "2026-11-25T15:18:04",
-   "ageMonths": 36.8,
+   "ageMonths": 36.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Mable is a 3-year-old girl looking for a special home where she can continue to build her confidence and enjoy the comforts of…",
@@ -1575,7 +1575,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:29:49Z",
    "_modified": "2026-11-25T15:53:31",
-   "ageMonths": 24.8,
+   "ageMonths": 24.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Anna is a nearly 2-year-old girl looking for a loving new home after being sadly left in a carrier with a note explaining that…",
@@ -1597,7 +1597,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:14:44Z",
    "_modified": "2026-11-25T09:15:32",
-   "ageMonths": 10.8,
+   "ageMonths": 10.9,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Arabella is a beautiful 10-month-old girl with the sweetest nature and a lovely little personality that is really starting to…",
@@ -1685,7 +1685,7 @@
    "reserved": false,
    "firstSeen": "2026-11-22T11:18:58Z",
    "_modified": "2026-11-25T14:25:56",
-   "ageMonths": 60.9,
+   "ageMonths": 61,
    "stage": "adult",
    "sex": "F",
    "blurb": "Pinky is a friendly 5 year old deaf white female cat who has come into our care after her owner sadly passed away.",
@@ -2147,7 +2147,7 @@
    "reserved": false,
    "firstSeen": "2026-10-13T15:46:00Z",
    "_modified": "2026-10-13T16:07:13",
-   "ageMonths": 62.2,
+   "ageMonths": 62.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "These two gorgeous 5-year-old tabby girls are looking for a patient, loving home where they can settle in at their own pace and…",
@@ -2499,7 +2499,7 @@
    "reserved": false,
    "firstSeen": "2026-07-20T11:02:39Z",
    "_modified": "2026-07-20T11:02:39",
-   "ageMonths": 17,
+   "ageMonths": 17.1,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Meet Gabrella, Joxer & Xena – a beautiful family looking for their happy ending together.",
