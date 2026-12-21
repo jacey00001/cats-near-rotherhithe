@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:20:24.916Z",
+ "updatedAt": "2026-12-21T00:24:08.417Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-20T19:20:24.916Z"
+   "lastOk": "2026-12-21T00:24:08.417Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 59,
    "kittens": 10,
    "status": "ok",
-   "lastOk": "2026-12-20T19:20:24.916Z"
+   "lastOk": "2026-12-21T00:24:08.417Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-20T19:20:24.916Z"
+   "lastOk": "2026-12-21T00:24:08.417Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-20T19:20:24.916Z"
+   "lastOk": "2026-12-21T00:24:08.417Z"
   }
  ],
  "moreLinks": [
@@ -679,7 +679,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/blitzen",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xn6iHIAQ-thumb.webp?itok=BLLAzJAX",
    "breed": "Domestic Short-hair",
-   "ageMonths": 49,
+   "ageMonths": 50,
    "stage": "adult",
    "reserved": false,
    "sex": "F",
@@ -2565,7 +2565,7 @@
    "reserved": false,
    "firstSeen": "2026-05-26T08:20:39Z",
    "_modified": "2026-05-26T08:20:39",
-   "ageMonths": 18.8,
+   "ageMonths": 18.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Erica is a sweet and affectionate 1-year-old neutered girl looking for her forever home.",
@@ -2587,7 +2587,7 @@
    "reserved": false,
    "firstSeen": "2026-03-23T09:37:33Z",
    "_modified": "2026-03-23T09:37:33",
-   "ageMonths": 20.9,
+   "ageMonths": 21,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Oscar and Tilly are a brother-and-sister pair, nearly one year old, who have come a long way since arriving as timid kittens.",
