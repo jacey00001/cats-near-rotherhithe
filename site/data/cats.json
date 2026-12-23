@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T10:01:27.578Z",
+ "updatedAt": "2026-12-23T18:59:59.396Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-23T10:01:27.578Z"
+   "lastOk": "2026-12-23T18:59:59.396Z"
   },
   {
    "id": "celia-canning-town",
@@ -37,10 +37,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/canning-town/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 2.6,
-   "count": 57,
-   "kittens": 12,
+   "count": 56,
+   "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-23T10:01:27.578Z"
+   "lastOk": "2026-12-23T18:59:59.396Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-23T10:01:27.578Z"
+   "lastOk": "2026-12-23T18:59:59.396Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 1,
    "status": "ok",
-   "lastOk": "2026-12-23T10:01:27.578Z"
+   "lastOk": "2026-12-23T18:59:59.396Z"
   }
  ],
  "moreLinks": [
@@ -99,6 +99,120 @@
  ],
  "cats": [
   {
+   "id": "battersea:domino",
+   "shelterId": "battersea",
+   "name": "Domino",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/domino",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xanIAIAY-thumb.webp?itok=oWrZKDFS",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 15,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": null,
+   "_detail": {
+    "sex": "F",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "15 months"
+  },
+  {
+   "id": "battersea:edwina",
+   "shelterId": "battersea",
+   "name": "Edwina",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/edwina",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xbsYyIAI-thumb.webp?itok=cYSXBcYw",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 25,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "F",
+   "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime."
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:goku",
+   "shelterId": "battersea",
+   "name": "Goku",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/goku",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x9uU4IAI-thumb.webp?itok=wlcVoFRd",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 89,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "This mini panther is an affectionate and loving boy who adores flopping down beside his favourite people and rolling around as…",
+   "_detail": {
+    "sex": "M",
+    "blurb": "This mini panther is an affectionate and loving boy who adores flopping down beside his favourite people and rolling around as…"
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "7 years"
+  },
+  {
+   "id": "battersea:sasha",
+   "shelterId": "battersea",
+   "name": "Sasha",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sasha",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yDj06IAC-thumb.webp?itok=apUBGvDF",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 126,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "Say hello to Sasha, a sweet and gentle girl with a lovely personality waiting to shine!",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Say hello to Sasha, a sweet and gentle girl with a lovely personality waiting to shine!"
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "10 years"
+  },
+  {
+   "id": "battersea:sulley",
+   "shelterId": "battersea",
+   "name": "Sulley",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sulley",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000uwW2UIAU-thumb.webp?itok=ZWSuzYwm",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 77,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:wellington",
+   "shelterId": "battersea",
+   "name": "Wellington",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wellington",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x1LqAIAU-thumb.webp?itok=JY9FpNm0",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 64,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-23T18:59:59.396Z",
+   "ageText": "5 years"
+  },
+  {
    "id": "battersea:orion",
    "shelterId": "battersea",
    "name": "Orion",
@@ -116,44 +230,6 @@
    },
    "firstSeen": "2026-12-23T10:01:27.578Z",
    "ageText": "5 years"
-  },
-  {
-   "id": "battersea:binx",
-   "shelterId": "battersea",
-   "name": "Binx",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/binx",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yd1t3IAA-thumb.webp?itok=wRDYMaVH",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 41,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "If you are looking for a cat with a larger-than-life personality, Binx is ready to take centre stage in your living room.",
-   "_detail": {
-    "sex": "M",
-    "blurb": "If you are looking for a cat with a larger-than-life personality, Binx is ready to take centre stage in your living room."
-   },
-   "firstSeen": "2026-12-22T19:20:27.396Z",
-   "ageText": "3 years"
-  },
-  {
-   "id": "battersea:bisto",
-   "shelterId": "battersea",
-   "name": "Bisto",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/bisto",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yjt7SIAQ-thumb.webp?itok=15xYve3J",
-   "breed": "British Blue",
-   "ageMonths": 19,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-22T19:20:27.396Z",
-   "ageText": "19 months"
   },
   {
    "id": "battersea:fluffy",
@@ -238,25 +314,6 @@
    "ageText": "6 months"
   },
   {
-   "id": "battersea:gingin",
-   "shelterId": "battersea",
-   "name": "Gingin",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/gingin",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yhkrUIAQ-thumb.webp?itok=0DRUcl_U",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 23,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-22T10:15:13.457Z",
-   "ageText": "23 months"
-  },
-  {
    "id": "battersea:ren",
    "shelterId": "battersea",
    "name": "Ren",
@@ -293,25 +350,6 @@
    },
    "firstSeen": "2026-12-22T10:15:13.457Z",
    "ageText": "14 months"
-  },
-  {
-   "id": "battersea:snow-white",
-   "shelterId": "battersea",
-   "name": "Snow white",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snow-white",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000vpcVYIAY-thumb.webp?itok=N0iNVPrt",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 58,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-21T21:04:31.242Z",
-   "ageText": "4 years"
   },
   {
    "id": "battersea:tarka-dhal",
@@ -415,44 +453,6 @@
    "ageText": "9 months"
   },
   {
-   "id": "battersea:maysilee",
-   "shelterId": "battersea",
-   "name": "Maysilee",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/maysilee",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xwRNdIAM-thumb.webp?itok=j72Hvoug",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 16,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "Maysilee our little spark of joy in a furry coat she is pure magic, mostly nap-powered.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "Maysilee our little spark of joy in a furry coat she is pure magic, mostly nap-powered."
-   },
-   "firstSeen": "2026-12-20T12:18:38.587Z",
-   "ageText": "16 months"
-  },
-  {
-   "id": "battersea:sweet-potato-pie",
-   "shelterId": "battersea",
-   "name": "Sweet potato pie",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sweet-potato-pie",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xur7hIAA-thumb.webp?itok=--NxkwNG",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 24,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-20T12:18:38.587Z",
-   "ageText": "2 years"
-  },
-  {
    "id": "battersea:meowmi",
    "shelterId": "battersea",
    "name": "Meowmi",
@@ -518,7 +518,7 @@
    "reserved": true,
    "firstSeen": "2026-12-18T21:42:24Z",
    "_modified": "2026-12-21T11:26:58",
-   "ageMonths": 48.1,
+   "ageMonths": 48.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Hattie is a friendly 4 year female cat who is seeking a new home with a garden....",
@@ -562,7 +562,7 @@
    "reserved": true,
    "firstSeen": "2026-12-18T21:21:48Z",
    "_modified": "2026-12-20T17:36:27",
-   "ageMonths": 48.1,
+   "ageMonths": 48.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Ren is a shy 4 year old male cat who has come into our care after his owner was moving away.",
@@ -606,7 +606,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T20:42:09Z",
    "_modified": "2026-12-21T11:33:01",
-   "ageMonths": 9.1,
+   "ageMonths": 9.2,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Lara is a friendly 9 month old female cat who was handed in to us after her owner passed away and relatives who were allergic to…",
@@ -628,7 +628,7 @@
    "reserved": true,
    "firstSeen": "2026-12-18T20:34:37Z",
    "_modified": "2026-12-22T11:55:18",
-   "ageMonths": 36.1,
+   "ageMonths": 36.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "George is a very friendly, cuddly approx 3 year old male cat.",
@@ -973,28 +973,6 @@
    "ageText": "2 years"
   },
   {
-   "id": "celia:16622",
-   "shelterId": "celia-canning-town",
-   "name": "Regency",
-   "url": "https://www.celiahammond.org/cat-list/regency/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/IMG_20261210_132556-768x931.webp",
-   "reserved": true,
-   "firstSeen": "2026-12-10T13:29:27Z",
-   "_modified": "2026-12-22T14:26:08",
-   "ageMonths": 10.4,
-   "stage": "kitten",
-   "sex": "F",
-   "blurb": "Reserved Meet Regency, a lovely ten-month-old girl who is looking for a loving home of her own.",
-   "_detail": {
-    "age": 10,
-    "stageHint": "adult",
-    "sex": "F",
-    "blurb": "Reserved Meet Regency, a lovely ten-month-old girl who is looking for a loving home of her own.",
-    "notCat": false
-   },
-   "ageText": "10 months"
-  },
-  {
    "id": "celia:16618",
    "shelterId": "celia-canning-town",
    "name": "Petra",
@@ -1134,7 +1112,7 @@
    "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/CourtneyandCaine-768x793.webp",
    "reserved": false,
    "firstSeen": "2026-12-08T20:29:07Z",
-   "_modified": "2026-12-08T20:29:07",
+   "_modified": "2026-12-23T14:09:21",
    "ageMonths": 1.4,
    "stage": "kitten",
    "sex": "F",
@@ -1347,6 +1325,28 @@
    "ageText": "3 years"
   },
   {
+   "id": "celia:16445",
+   "shelterId": "celia-canning-town",
+   "name": "Hammer",
+   "url": "https://www.celiahammond.org/cat-list/hammer/",
+   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/IMG-20261125-WA0016-768x1024.webp",
+   "reserved": false,
+   "firstSeen": "2026-12-02T15:27:07Z",
+   "_modified": "2026-12-23T13:24:42",
+   "ageMonths": 12.7,
+   "stage": "adult",
+   "sex": "M",
+   "blurb": "Meet Hammer, a sweet little boy of around one year old who is hoping to find a loving home of his own.",
+   "_detail": {
+    "age": 12,
+    "stageHint": "unknown",
+    "sex": "M",
+    "blurb": "Meet Hammer, a sweet little boy of around one year old who is hoping to find a loving home of his own.",
+    "notCat": false
+   },
+   "ageText": "13 months"
+  },
+  {
    "id": "celia:16372",
    "shelterId": "celia-canning-town",
    "name": "Antonio",
@@ -1355,7 +1355,7 @@
    "reserved": false,
    "firstSeen": "2026-11-27T14:21:04Z",
    "_modified": "2026-12-01T15:04:09",
-   "ageMonths": 48.8,
+   "ageMonths": 48.9,
    "stage": "adult",
    "sex": "M",
    "blurb": "Antonio is a rather special 4-year-old boy who has found himself looking for a new home after being hit by a car.",
@@ -1377,7 +1377,7 @@
    "reserved": true,
    "firstSeen": "2026-11-27T14:18:14Z",
    "_modified": "2026-12-16T09:28:08",
-   "ageMonths": 120.8,
+   "ageMonths": 120.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Reserved Sunny is a gorgeous 10-year-old neutered girl who is looking for a loving home where she can finally put her difficult…",
@@ -1685,7 +1685,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T15:06:42Z",
    "_modified": "2026-12-21T11:37:38",
-   "ageMonths": 4.1,
+   "ageMonths": 4.2,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Sam (tabby) and Dougie (white/black) are approx 3 month old brothers and Pawticia is their approx 3 months old cousin.",
@@ -1707,7 +1707,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T14:47:22Z",
    "_modified": "2026-12-21T11:38:02",
-   "ageMonths": 37.1,
+   "ageMonths": 37.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Teddy is a friendly male cat approx 2-3 years old who was brought to us as a stray after he kept breaking into peoples homes in…",
@@ -1729,7 +1729,7 @@
    "reserved": true,
    "firstSeen": "2026-11-18T13:24:04Z",
    "_modified": "2026-12-14T10:42:49",
-   "ageMonths": 37.1,
+   "ageMonths": 37.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Monty is a very friendly approx 3 year male cat who came to us as a stray with a very nasty wound on the back of his neck.",
@@ -1817,7 +1817,7 @@
    "reserved": false,
    "firstSeen": "2026-11-12T11:30:27Z",
    "_modified": "2026-11-12T14:35:51",
-   "ageMonths": 49.3,
+   "ageMonths": 49.4,
    "stage": "adult",
    "sex": "M",
    "blurb": "Jersey, 4 years old, is looking for a warm and loving home!",
@@ -1883,7 +1883,7 @@
    "reserved": false,
    "firstSeen": "2026-11-09T12:44:33Z",
    "_modified": "2026-11-09T12:44:33",
-   "ageMonths": 13.4,
+   "ageMonths": 13.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beautiful Daniella is just over a year old and is yet another young mum who found herself pregnant and seemingly abandoned, with…",
@@ -1894,7 +1894,7 @@
     "blurb": "Beautiful Daniella is just over a year old and is yet another young mum who found herself pregnant and seemingly abandoned, with…",
     "notCat": false
    },
-   "ageText": "13 months"
+   "ageText": "14 months"
   },
   {
    "id": "celia:15900",
@@ -1939,28 +1939,6 @@
     "notCat": false
    },
    "ageText": null
-  },
-  {
-   "id": "celia:15838",
-   "shelterId": "celia-canning-town",
-   "name": "Wesley-Anne",
-   "url": "https://www.celiahammond.org/cat-list/wesley-anne/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/IMG_20261217_163117-768x493.webp",
-   "reserved": false,
-   "firstSeen": "2026-11-02T14:29:08Z",
-   "_modified": "2026-12-18T10:00:31",
-   "ageMonths": 13.7,
-   "stage": "adult",
-   "sex": "F",
-   "blurb": "Meet approximately 1½ year old Wesley-Anne!",
-   "_detail": {
-    "age": 12,
-    "stageHint": "kitten",
-    "sex": "F",
-    "blurb": "Meet approximately 1½ year old Wesley-Anne!",
-    "notCat": false
-   },
-   "ageText": "14 months"
   },
   {
    "id": "celia:15833",
@@ -2279,7 +2257,7 @@
    "reserved": true,
    "firstSeen": "2026-09-09T15:56:55Z",
    "_modified": "2026-11-02T14:39:07",
-   "ageMonths": 39.4,
+   "ageMonths": 39.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "ON HOLD Peppermint Patti is a beautiful 3-year-old neutered girl who is searching for her forever home.",
