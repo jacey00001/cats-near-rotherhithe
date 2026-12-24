@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:29:10.454Z",
+ "updatedAt": "2026-12-24T10:24:43.712Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-24T01:29:10.454Z"
+   "lastOk": "2026-12-24T10:24:43.712Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-24T01:29:10.454Z"
+   "lastOk": "2026-12-24T10:24:43.712Z"
   },
   {
    "id": "cp-blackheath",
@@ -58,8 +58,8 @@
    "distanceMi": 2.8,
    "count": 1,
    "kittens": 0,
-   "status": "stale",
-   "lastOk": "2026-12-23T18:59:59.396Z"
+   "status": "ok",
+   "lastOk": "2026-12-24T10:24:43.712Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 1,
    "status": "ok",
-   "lastOk": "2026-12-24T01:29:10.454Z"
+   "lastOk": "2026-12-24T10:24:43.712Z"
   }
  ],
  "moreLinks": [
@@ -278,7 +278,7 @@
    "reserved": false,
    "firstSeen": "2026-12-22T15:24:21Z",
    "_modified": "2026-12-22T15:24:21",
-   "ageMonths": 6,
+   "ageMonths": 6.1,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "River is a beautiful tortoiseshell girl, aged 1 year, and Harbor is her adorable 6-month-old son.",
@@ -300,7 +300,7 @@
    "reserved": false,
    "firstSeen": "2026-12-22T15:19:03Z",
    "_modified": "2026-12-22T15:30:11",
-   "ageMonths": 6,
+   "ageMonths": 6.1,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Puddle is a handsome black male and Splash is a beautiful tortoiseshell female.",
@@ -915,7 +915,7 @@
    "reserved": false,
    "firstSeen": "2026-12-16T13:02:12Z",
    "_modified": "2026-12-18T09:48:37",
-   "ageMonths": 12.2,
+   "ageMonths": 12.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "Henrietta is a beautiful 1-year-old black female looking for her forever home.",
@@ -937,7 +937,7 @@
    "reserved": false,
    "firstSeen": "2026-12-16T13:00:12Z",
    "_modified": "2026-12-16T13:00:12",
-   "ageMonths": 24.2,
+   "ageMonths": 24.3,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Bojana (2 years old) and her son Oyster (6 months old) are looking for a loving new indoor home together.",
@@ -981,7 +981,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:24:54Z",
    "_modified": "2026-12-10T13:24:54",
-   "ageMonths": 60.4,
+   "ageMonths": 60.5,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Picture Perfect Petra!",
@@ -1003,7 +1003,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:23:12Z",
    "_modified": "2026-12-10T13:23:12",
-   "ageMonths": 4.4,
+   "ageMonths": 4.5,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Introducing Mac and her lovely mum, Cheese!",
@@ -1014,7 +1014,7 @@
     "blurb": "Introducing Mac and her lovely mum, Cheese!",
     "notCat": false
    },
-   "ageText": "4 months"
+   "ageText": "5 months"
   },
   {
    "id": "celia:16606",
@@ -1025,7 +1025,7 @@
    "reserved": true,
    "firstSeen": "2026-12-10T13:07:15Z",
    "_modified": "2026-12-22T14:25:40",
-   "ageMonths": 3.4,
+   "ageMonths": 3.5,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Reserved Meet Maxine and Sugarplum, two gorgeous young tabby girls who are still finding their feet and learning that humans…",
@@ -1036,7 +1036,7 @@
     "blurb": "Reserved Meet Maxine and Sugarplum, two gorgeous young tabby girls who are still finding their feet and learning that humans…",
     "notCat": false
    },
-   "ageText": "3 months"
+   "ageText": "4 months"
   },
   {
    "id": "celia:16602",
@@ -1047,7 +1047,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:01:19Z",
    "_modified": "2026-12-10T13:01:19",
-   "ageMonths": 6.4,
+   "ageMonths": 6.5,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Meet Peter Rabbit and his sister Cotton Tail, two gorgeous six-month-old kittens who are looking for a special home together.",
@@ -1058,7 +1058,7 @@
     "blurb": "Meet Peter Rabbit and his sister Cotton Tail, two gorgeous six-month-old kittens who are looking for a special home together.",
     "notCat": false
    },
-   "ageText": "6 months"
+   "ageText": "7 months"
   },
   {
    "id": "celia:16576",
@@ -1179,7 +1179,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T13:52:24Z",
    "_modified": "2026-12-21T11:35:17",
-   "ageMonths": 7.5,
+   "ageMonths": 7.6,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Trio of friendly seven month siblings (two male and one female) who have come in to our care after their owner moved abroad.",
@@ -1201,7 +1201,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:33:27Z",
    "_modified": "2026-12-07T10:33:46",
-   "ageMonths": 24.5,
+   "ageMonths": 24.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Tara and Stormy are a very special mother and daughter duo looking for a loving home together.",
@@ -1223,7 +1223,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T10:28:02Z",
    "_modified": "2026-12-07T10:28:02",
-   "ageMonths": 48.5,
+   "ageMonths": 48.6,
    "stage": "adult",
    "sex": "M",
    "blurb": "Alfie is a handsome boy of around 4 years old who spent the last 2 years living as a stray before coming into our care.",
@@ -1311,7 +1311,7 @@
    "reserved": false,
    "firstSeen": "2026-12-04T15:04:32Z",
    "_modified": "2026-12-04T15:04:32",
-   "ageMonths": 36.6,
+   "ageMonths": 36.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Davina is a 2–3-year-old girl who has sadly had a rather unsettled start to life.",
@@ -1531,7 +1531,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T11:45:24Z",
    "_modified": "2026-11-25T15:18:04",
-   "ageMonths": 36.9,
+   "ageMonths": 37,
    "stage": "adult",
    "sex": "F",
    "blurb": "Mable is a 3-year-old girl looking for a special home where she can continue to build her confidence and enjoy the comforts of…",
@@ -1553,7 +1553,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:29:49Z",
    "_modified": "2026-11-25T15:53:31",
-   "ageMonths": 24.9,
+   "ageMonths": 25,
    "stage": "adult",
    "sex": "F",
    "blurb": "Anna is a nearly 2-year-old girl looking for a loving new home after being sadly left in a carrier with a note explaining that…",
@@ -1575,7 +1575,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:14:44Z",
    "_modified": "2026-11-25T09:15:32",
-   "ageMonths": 10.9,
+   "ageMonths": 11,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Arabella is a beautiful 10-month-old girl with the sweetest nature and a lovely little personality that is really starting to…",
@@ -1663,7 +1663,7 @@
    "reserved": false,
    "firstSeen": "2026-11-22T11:18:58Z",
    "_modified": "2026-11-25T14:25:56",
-   "ageMonths": 61,
+   "ageMonths": 61.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Pinky is a friendly 5 year old deaf white female cat who has come into our care after her owner sadly passed away.",
@@ -2081,7 +2081,7 @@
    "reserved": false,
    "firstSeen": "2026-10-13T15:46:00Z",
    "_modified": "2026-10-13T16:07:13",
-   "ageMonths": 62.3,
+   "ageMonths": 62.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "These two gorgeous 5-year-old tabby girls are looking for a patient, loving home where they can settle in at their own pace and…",
@@ -2433,7 +2433,7 @@
    "reserved": false,
    "firstSeen": "2026-07-20T11:02:39Z",
    "_modified": "2026-07-20T11:02:39",
-   "ageMonths": 17.1,
+   "ageMonths": 17.2,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Meet Gabrella, Joxer & Xena – a beautiful family looking for their happy ending together.",
