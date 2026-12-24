@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:59:59.396Z",
+ "updatedAt": "2026-12-24T01:29:10.454Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-23T18:59:59.396Z"
+   "lastOk": "2026-12-24T01:29:10.454Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-23T18:59:59.396Z"
+   "lastOk": "2026-12-24T01:29:10.454Z"
   },
   {
    "id": "cp-blackheath",
@@ -58,7 +58,7 @@
    "distanceMi": 2.8,
    "count": 1,
    "kittens": 0,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-23T18:59:59.396Z"
   },
   {
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 1,
    "status": "ok",
-   "lastOk": "2026-12-23T18:59:59.396Z"
+   "lastOk": "2026-12-24T01:29:10.454Z"
   }
  ],
  "moreLinks": [
@@ -856,7 +856,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/banana",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yUMGgIAO-thumb.webp?itok=FuLnSOpn",
    "breed": "Domestic Short-hair",
-   "ageMonths": 155,
+   "ageMonths": 156,
    "stage": "senior",
    "reserved": false,
    "sex": "F",
@@ -866,7 +866,7 @@
     "blurb": null
    },
    "firstSeen": "2026-12-17T13:07:17.076Z",
-   "ageText": "12 years"
+   "ageText": "13 years"
   },
   {
    "id": "battersea:fred-wells",
@@ -2499,7 +2499,7 @@
    "reserved": false,
    "firstSeen": "2026-05-26T08:20:39Z",
    "_modified": "2026-05-26T08:20:39",
-   "ageMonths": 18.9,
+   "ageMonths": 19,
    "stage": "adult",
    "sex": "F",
    "blurb": "Erica is a sweet and affectionate 1-year-old neutered girl looking for her forever home.",
@@ -2521,7 +2521,7 @@
    "reserved": false,
    "firstSeen": "2026-03-23T09:37:33Z",
    "_modified": "2026-03-23T09:37:33",
-   "ageMonths": 21,
+   "ageMonths": 21.1,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Oscar and Tilly are a brother-and-sister pair, nearly one year old, who have come a long way since arriving as timid kittens.",
@@ -2697,7 +2697,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:55:49Z",
    "_modified": "2026-03-30T09:30:41",
-   "ageMonths": 31.3,
+   "ageMonths": 31.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically give birth to two litter of kittens, the first litter in Spring and the second in late…",
@@ -2741,7 +2741,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:28:30Z",
    "_modified": "2026-03-30T09:32:36",
-   "ageMonths": 31.3,
+   "ageMonths": 31.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically have two litters a year, Spring and Summer.",
