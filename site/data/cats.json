@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:44:47.322Z",
+ "updatedAt": "2026-12-25T01:21:24.454Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-24T18:44:47.322Z"
+   "lastOk": "2026-12-25T01:21:24.454Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-24T18:44:47.322Z"
+   "lastOk": "2026-12-25T01:21:24.454Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-24T18:44:47.322Z"
+   "lastOk": "2026-12-25T01:21:24.454Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-24T18:44:47.322Z"
+   "lastOk": "2026-12-25T01:21:24.454Z"
   }
  ],
  "moreLinks": [
@@ -124,7 +124,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/izzie",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000mJ2KHIA0-thumb.webp?itok=7BpN2vdL",
    "breed": "Domestic Short-hair",
-   "ageMonths": 154,
+   "ageMonths": 155,
    "stage": "senior",
    "reserved": false,
    "sex": "F",
@@ -1839,7 +1839,7 @@
    "reserved": false,
    "firstSeen": "2026-11-10T18:02:31Z",
    "_modified": "2026-11-10T18:02:31",
-   "ageMonths": 6.4,
+   "ageMonths": 6.5,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Luka and Fairy are two lovely 5-month-old girls looking for a home together.",
@@ -1850,7 +1850,7 @@
     "blurb": "Luka and Fairy are two lovely 5-month-old girls looking for a home together.",
     "notCat": false
    },
-   "ageText": "6 months"
+   "ageText": "7 months"
   },
   {
    "id": "celia:15945",
