@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:34:20.144Z",
+ "updatedAt": "2026-12-25T18:44:24.888Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -21,7 +21,7 @@
    "distanceMi": 1.7,
    "count": 44,
    "kittens": 11,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-25T10:34:20.144Z"
   },
   {
@@ -39,7 +39,7 @@
    "distanceMi": 2.6,
    "count": 56,
    "kittens": 11,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-25T10:34:20.144Z"
   },
   {
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-25T10:34:20.144Z"
+   "lastOk": "2026-12-25T18:44:24.888Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-25T10:34:20.144Z"
+   "lastOk": "2026-12-25T18:44:24.888Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,44 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:snoopy",
+   "shelterId": "battersea",
+   "name": "Snoopy",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/snoopy",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yBWMzIAO-thumb.webp?itok=3f1kYA9A",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 76,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "This wonderful lad is a cuddle bug just waiting for the right home to make his own!"
+   },
+   "firstSeen": "2026-12-25T18:44:24.888Z",
+   "ageText": "6 years"
+  },
+  {
+   "id": "battersea:stitch",
+   "shelterId": "battersea",
+   "name": "Stitch",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/stitch",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yvm5OIAQ-thumb.webp?itok=JazGR11w",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 89,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "This beautiful boy is looking for his new home in time for the new year to snuggle up on the sofa for movie nights.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "This beautiful boy is looking for his new home in time for the new year to snuggle up on the sofa for movie nights."
+   },
+   "firstSeen": "2026-12-25T18:44:24.888Z",
+   "ageText": "7 years"
+  },
   {
    "id": "battersea:cooper",
    "shelterId": "battersea",
@@ -249,25 +287,6 @@
    },
    "firstSeen": "2026-12-24T18:44:47.322Z",
    "ageText": "2 months"
-  },
-  {
-   "id": "battersea:domino",
-   "shelterId": "battersea",
-   "name": "Domino",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/domino",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xanIAIAY-thumb.webp?itok=oWrZKDFS",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 15,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-23T18:59:59.396Z",
-   "ageText": "15 months"
   },
   {
    "id": "battersea:edwina",
@@ -426,25 +445,6 @@
     "notCat": false
    },
    "ageText": "6 months"
-  },
-  {
-   "id": "battersea:ren",
-   "shelterId": "battersea",
-   "name": "Ren",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/ren",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPgj8IAC-thumb.webp?itok=Euc6KDGL",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 78,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": null,
-   "_detail": {
-    "sex": "F",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-22T10:15:13.457Z",
-   "ageText": "6 years"
   },
   {
    "id": "battersea:tarka-dhal",
