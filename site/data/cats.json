@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T01:21:24.454Z",
+ "updatedAt": "2026-12-25T10:34:20.144Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 44,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-25T01:21:24.454Z"
+   "lastOk": "2026-12-25T10:34:20.144Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-25T01:21:24.454Z"
+   "lastOk": "2026-12-25T10:34:20.144Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-25T01:21:24.454Z"
+   "lastOk": "2026-12-25T10:34:20.144Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-25T01:21:24.454Z"
+   "lastOk": "2026-12-25T10:34:20.144Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,25 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:cooper",
+   "shelterId": "battersea",
+   "name": "Cooper",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/cooper",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xkVeqIAE-thumb.webp?itok=bscprU1l",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 52,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "This handsome boy is so unique with his majestic black smudges!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "This handsome boy is so unique with his majestic black smudges!"
+   },
+   "firstSeen": "2026-12-25T10:34:20.144Z",
+   "ageText": "4 years"
+  },
   {
    "id": "battersea:frost",
    "shelterId": "battersea",
@@ -268,25 +287,6 @@
    },
    "firstSeen": "2026-12-23T18:59:59.396Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:goku",
-   "shelterId": "battersea",
-   "name": "Goku",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/goku",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x9uU4IAI-thumb.webp?itok=wlcVoFRd",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 89,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "This mini panther is an affectionate and loving boy who adores flopping down beside his favourite people and rolling around as…",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This mini panther is an affectionate and loving boy who adores flopping down beside his favourite people and rolling around as…"
-   },
-   "firstSeen": "2026-12-23T18:59:59.396Z",
-   "ageText": "7 years"
   },
   {
    "id": "battersea:sasha",
@@ -474,7 +474,7 @@
    "reserved": false,
    "firstSeen": "2026-12-20T18:48:00Z",
    "_modified": "2026-12-21T11:31:52",
-   "ageMonths": 108.1,
+   "ageMonths": 108.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Prince Boo is a friendly 9 year old male cat.",
@@ -496,7 +496,7 @@
    "reserved": false,
    "firstSeen": "2026-12-20T18:40:14Z",
    "_modified": "2026-12-21T11:32:09",
-   "ageMonths": 9.1,
+   "ageMonths": 9.2,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Rupert is a gentle, friendly male cat, 5 years and 9 months old who has sadly come into our care after his owner passed away.",
@@ -1597,7 +1597,7 @@
    "reserved": false,
    "firstSeen": "2026-11-23T11:25:48Z",
    "_modified": "2026-11-25T16:47:30",
-   "ageMonths": 49,
+   "ageMonths": 49.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Looking for an office assistant who doubles up as a professional lap warmer?",
@@ -1905,7 +1905,7 @@
    "reserved": false,
    "firstSeen": "2026-11-04T20:59:35Z",
    "_modified": "2026-12-21T11:39:38",
-   "ageMonths": 25.6,
+   "ageMonths": 25.7,
    "stage": "adult",
    "sex": "M",
    "blurb": "Alex and Ali are a pair of approx 2 year old brothers seeking a suitable outdoor home such as at a farm, stables, small holding…",
@@ -2235,7 +2235,7 @@
    "reserved": false,
    "firstSeen": "2026-09-14T09:29:43Z",
    "_modified": "2026-09-14T09:29:43",
-   "ageMonths": 27.3,
+   "ageMonths": 27.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Jessy and Ketty are two sweet sisters, around two years old, who are looking for a new home together.",
@@ -2345,7 +2345,7 @@
    "reserved": true,
    "firstSeen": "2026-08-05T15:52:49Z",
    "_modified": "2026-12-22T14:27:17",
-   "ageMonths": 16.6,
+   "ageMonths": 16.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Reserved Kicia is a lovely 1-year-old girl who came into our care after her owners sadly moved away and left her behind.",
@@ -2367,7 +2367,7 @@
    "reserved": false,
    "firstSeen": "2026-08-05T15:44:24Z",
    "_modified": "2026-08-05T15:44:24",
-   "ageMonths": 16.6,
+   "ageMonths": 16.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cleo Cake and Buskins are a beautiful pair of girls, around a year old, who are looking for a loving home together.",
