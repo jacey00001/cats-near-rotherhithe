@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:00:00.857Z",
+ "updatedAt": "2026-12-26T17:40:44.284Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-26T10:00:00.857Z"
+   "lastOk": "2026-12-26T17:40:44.284Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-26T10:00:00.857Z"
+   "lastOk": "2026-12-26T17:40:44.284Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-26T10:00:00.857Z"
+   "lastOk": "2026-12-26T17:40:44.284Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-26T10:00:00.857Z"
+   "lastOk": "2026-12-26T17:40:44.284Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,25 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:maysilee",
+   "shelterId": "battersea",
+   "name": "Maysilee",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/maysilee",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xwRNdIAM-thumb.webp?itok=j72Hvoug",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 16,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "Maysilee our little spark of joy in a furry coat she is pure magic, mostly nap-powered.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Maysilee our little spark of joy in a furry coat she is pure magic, mostly nap-powered."
+   },
+   "firstSeen": "2026-12-26T17:40:44.284Z",
+   "ageText": "16 months"
+  },
   {
    "id": "battersea:meowmi",
    "shelterId": "battersea",
@@ -183,7 +202,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 2,
    "stage": "kitten",
-   "reserved": false,
+   "reserved": true,
    "sex": "M",
    "blurb": "A little boy with lots of personality.",
    "_detail": {
@@ -297,7 +316,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 2,
    "stage": "kitten",
-   "reserved": false,
+   "reserved": true,
    "sex": "F",
    "blurb": "Stripes is ready to steal someone's heart!",
    "_detail": {
@@ -344,25 +363,6 @@
    },
    "firstSeen": "2026-12-23T18:59:59.396Z",
    "ageText": "6 years"
-  },
-  {
-   "id": "battersea:wellington",
-   "shelterId": "battersea",
-   "name": "Wellington",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/wellington",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x1LqAIAU-thumb.webp?itok=JY9FpNm0",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 64,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-23T18:59:59.396Z",
-   "ageText": "5 years"
   },
   {
    "id": "battersea:fluffy",
@@ -578,7 +578,7 @@
    "reserved": true,
    "firstSeen": "2026-12-18T21:21:48Z",
    "_modified": "2026-12-20T17:36:27",
-   "ageMonths": 48.2,
+   "ageMonths": 48.3,
    "stage": "adult",
    "sex": "M",
    "blurb": "Ren is a shy 4 year old male cat who has come into our care after his owner was moving away.",
@@ -622,7 +622,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T20:42:09Z",
    "_modified": "2026-12-21T11:33:01",
-   "ageMonths": 9.2,
+   "ageMonths": 9.3,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Lara is a friendly 9 month old female cat who was handed in to us after her owner passed away and relatives who were allergic to…",
@@ -1289,7 +1289,7 @@
    "reserved": false,
    "firstSeen": "2026-11-27T14:21:04Z",
    "_modified": "2026-12-01T15:04:09",
-   "ageMonths": 48.9,
+   "ageMonths": 49,
    "stage": "adult",
    "sex": "M",
    "blurb": "Antonio is a rather special 4-year-old boy who has found himself looking for a new home after being hit by a car.",
@@ -1311,7 +1311,7 @@
    "reserved": true,
    "firstSeen": "2026-11-27T14:18:14Z",
    "_modified": "2026-12-16T09:28:08",
-   "ageMonths": 120.9,
+   "ageMonths": 121,
    "stage": "adult",
    "sex": "F",
    "blurb": "Reserved Sunny is a gorgeous 10-year-old neutered girl who is looking for a loving home where she can finally put her difficult…",
@@ -1597,7 +1597,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T15:06:42Z",
    "_modified": "2026-12-21T11:37:38",
-   "ageMonths": 4.2,
+   "ageMonths": 4.3,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Sam (tabby) and Dougie (white/black) are approx 3 month old brothers and Pawticia is their approx 3 months old cousin.",
@@ -1619,7 +1619,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T14:47:22Z",
    "_modified": "2026-12-21T11:38:02",
-   "ageMonths": 37.2,
+   "ageMonths": 37.3,
    "stage": "adult",
    "sex": "M",
    "blurb": "Teddy is a friendly male cat approx 2-3 years old who was brought to us as a stray after he kept breaking into peoples homes in…",
@@ -1641,7 +1641,7 @@
    "reserved": true,
    "firstSeen": "2026-11-18T13:24:04Z",
    "_modified": "2026-12-14T10:42:49",
-   "ageMonths": 37.2,
+   "ageMonths": 37.3,
    "stage": "adult",
    "sex": "M",
    "blurb": "Monty is a very friendly approx 3 year male cat who came to us as a stray with a very nasty wound on the back of his neck.",
@@ -1729,7 +1729,7 @@
    "reserved": false,
    "firstSeen": "2026-11-12T11:30:27Z",
    "_modified": "2026-11-12T14:35:51",
-   "ageMonths": 49.4,
+   "ageMonths": 49.5,
    "stage": "adult",
    "sex": "M",
    "blurb": "Jersey, 4 years old, is looking for a warm and loving home!",
@@ -1795,7 +1795,7 @@
    "reserved": false,
    "firstSeen": "2026-11-09T12:44:33Z",
    "_modified": "2026-11-09T12:44:33",
-   "ageMonths": 13.5,
+   "ageMonths": 13.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beautiful Daniella is just over a year old and is yet another young mum who found herself pregnant and seemingly abandoned, with…",
@@ -2125,7 +2125,7 @@
    "reserved": true,
    "firstSeen": "2026-09-09T15:56:55Z",
    "_modified": "2026-11-02T14:39:07",
-   "ageMonths": 39.5,
+   "ageMonths": 39.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "ON HOLD Peppermint Patti is a beautiful 3-year-old neutered girl who is searching for her forever home.",
