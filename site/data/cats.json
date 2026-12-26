@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T01:12:07.626Z",
+ "updatedAt": "2026-12-26T10:00:00.857Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -19,10 +19,10 @@
    "listUrl": "https://www.celiahammond.org/adoption/lewisham/",
    "visit": "Rescue centre and vet clinic. Call or email first to arrange a visit.",
    "distanceMi": 1.7,
-   "count": 44,
+   "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-26T01:12:07.626Z"
+   "lastOk": "2026-12-26T10:00:00.857Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-26T01:12:07.626Z"
+   "lastOk": "2026-12-26T10:00:00.857Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-26T01:12:07.626Z"
+   "lastOk": "2026-12-26T10:00:00.857Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-26T01:12:07.626Z"
+   "lastOk": "2026-12-26T10:00:00.857Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,25 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:meowmi",
+   "shelterId": "battersea",
+   "name": "Meowmi",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/meowmi",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yJtmEIAS-thumb.webp?itok=SgI5BFWG",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 40,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "A charming little flirt with lots of love to give!",
+   "_detail": {
+    "sex": "M",
+    "blurb": "A charming little flirt with lots of love to give!"
+   },
+   "firstSeen": "2026-12-26T10:00:00.857Z",
+   "ageText": "3 years"
+  },
   {
    "id": "battersea:snoopy",
    "shelterId": "battersea",
@@ -287,25 +306,6 @@
    },
    "firstSeen": "2026-12-24T18:44:47.322Z",
    "ageText": "2 months"
-  },
-  {
-   "id": "battersea:edwina",
-   "shelterId": "battersea",
-   "name": "Edwina",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/edwina",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xbsYyIAI-thumb.webp?itok=cYSXBcYw",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 25,
-   "stage": "adult",
-   "reserved": true,
-   "sex": "F",
-   "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime."
-   },
-   "firstSeen": "2026-12-23T18:59:59.396Z",
-   "ageText": "2 years"
   },
   {
    "id": "battersea:sasha",
@@ -548,28 +548,6 @@
    "ageText": "14 years"
   },
   {
-   "id": "celia:16767",
-   "shelterId": "celia-lewisham",
-   "name": "Hattie",
-   "url": "https://www.celiahammond.org/cat-list/hattie/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Hattieweb2-768x576.webp",
-   "reserved": true,
-   "firstSeen": "2026-12-18T21:42:24Z",
-   "_modified": "2026-12-21T11:26:58",
-   "ageMonths": 48.2,
-   "stage": "adult",
-   "sex": "F",
-   "blurb": "Hattie is a friendly 4 year female cat who is seeking a new home with a garden....",
-   "_detail": {
-    "age": 48,
-    "stageHint": "unknown",
-    "sex": "F",
-    "blurb": "Hattie is a friendly 4 year female cat who is seeking a new home with a garden....",
-    "notCat": false
-   },
-   "ageText": "4 years"
-  },
-  {
    "id": "celia:16766",
    "shelterId": "celia-lewisham",
    "name": "Misso",
@@ -658,50 +636,6 @@
    "ageText": "9 months"
   },
   {
-   "id": "celia:16746",
-   "shelterId": "celia-lewisham",
-   "name": "George",
-   "url": "https://www.celiahammond.org/cat-list/george/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/Georgeweb2-e1797626008132-300x300.webp",
-   "reserved": true,
-   "firstSeen": "2026-12-18T20:34:37Z",
-   "_modified": "2026-12-22T11:55:18",
-   "ageMonths": 36.2,
-   "stage": "adult",
-   "sex": "M",
-   "blurb": "George is a very friendly, cuddly approx 3 year old male cat.",
-   "_detail": {
-    "age": 36,
-    "stageHint": "unknown",
-    "sex": "M",
-    "blurb": "George is a very friendly, cuddly approx 3 year old male cat.",
-    "notCat": false
-   },
-   "ageText": "3 years"
-  },
-  {
-   "id": "celia:16740",
-   "shelterId": "celia-lewisham",
-   "name": "Charlie and Shadow",
-   "url": "https://www.celiahammond.org/cat-list/charlie-and-shadow/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/12/ShadowandCharlieweb-e1797625118922-768x684.webp",
-   "reserved": true,
-   "firstSeen": "2026-12-18T20:19:18Z",
-   "_modified": "2026-12-20T17:37:26",
-   "ageMonths": null,
-   "stage": "unknown",
-   "sex": null,
-   "blurb": "Shadow and Charlie are a pair of friendly young cats who are seeking a new home together.",
-   "_detail": {
-    "age": null,
-    "stageHint": "unknown",
-    "sex": null,
-    "blurb": "Shadow and Charlie are a pair of friendly young cats who are seeking a new home together.",
-    "notCat": false
-   },
-   "ageText": null
-  },
-  {
    "id": "celia:16725",
    "shelterId": "celia-canning-town",
    "name": "Joaquin Phoenix and Teetoo",
@@ -732,7 +666,7 @@
    "reserved": false,
    "firstSeen": "2026-12-18T13:39:29Z",
    "_modified": "2026-12-21T11:33:55",
-   "ageMonths": 168.2,
+   "ageMonths": 168.3,
    "stage": "senior",
    "sex": "M",
    "blurb": "Billy is a 14 year old male cat who is in need of a new home after his elderly owner could no longer care for him.",
@@ -959,7 +893,7 @@
    "reserved": false,
    "firstSeen": "2026-12-15T11:36:29Z",
    "_modified": "2026-12-15T11:36:29",
-   "ageMonths": 24.3,
+   "ageMonths": 24.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Elsie is a stunningly pretty girl, around two years old, who came into our care after being found living as a stray.",
@@ -1611,28 +1545,6 @@
    "ageText": "4 years"
   },
   {
-   "id": "celia:16204",
-   "shelterId": "celia-lewisham",
-   "name": "Smurf",
-   "url": "https://www.celiahammond.org/cat-list/smurf-found-in-se13/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/11/Smurf2-768x576.webp",
-   "reserved": true,
-   "firstSeen": "2026-11-22T18:44:45Z",
-   "_modified": "2026-12-19T19:23:04",
-   "ageMonths": null,
-   "stage": "unknown",
-   "sex": "M",
-   "blurb": "Smurf was brought to us after he had been crying at front doors on a street in SE13 for several days.",
-   "_detail": {
-    "age": null,
-    "stageHint": "unknown",
-    "sex": "M",
-    "blurb": "Smurf was brought to us after he had been crying at front doors on a street in SE13 for several days.",
-    "notCat": false
-   },
-   "ageText": null
-  },
-  {
    "id": "celia:16191",
    "shelterId": "celia-lewisham",
    "name": "Perky",
@@ -1971,7 +1883,7 @@
    "reserved": false,
    "firstSeen": "2026-10-30T22:24:19Z",
    "_modified": "2026-12-19T09:50:11",
-   "ageMonths": 205.8,
+   "ageMonths": 205.9,
    "stage": "senior",
    "sex": "F",
    "blurb": "Minnie is a friendly 17 year old cat who was previously adopted from ourselves in 2022 but has sadly been returned to us after…",
@@ -2007,50 +1919,6 @@
    "ageText": null
   },
   {
-   "id": "celia:15761",
-   "shelterId": "celia-lewisham",
-   "name": "Evan",
-   "url": "https://www.celiahammond.org/cat-list/evan/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/10/Evanweb-768x576.webp",
-   "reserved": true,
-   "firstSeen": "2026-10-30T21:14:58Z",
-   "_modified": "2026-12-22T12:45:26",
-   "ageMonths": null,
-   "stage": "senior",
-   "sex": "F",
-   "blurb": "Evan is an older female cat who came to us as an apparent stray with a limp.",
-   "_detail": {
-    "age": null,
-    "stageHint": "senior",
-    "sex": "F",
-    "blurb": "Evan is an older female cat who came to us as an apparent stray with a limp.",
-    "notCat": false
-   },
-   "ageText": null
-  },
-  {
-   "id": "celia:15759",
-   "shelterId": "celia-lewisham",
-   "name": "Vinnie",
-   "url": "https://www.celiahammond.org/cat-list/vinnie/",
-   "img": "https://www.celiahammond.org/wp-content/uploads/2026/10/Vinnieweb-768x576.webp",
-   "reserved": true,
-   "firstSeen": "2026-10-30T21:07:18Z",
-   "_modified": "2026-12-06T14:24:40",
-   "ageMonths": 145.8,
-   "stage": "senior",
-   "sex": "M",
-   "blurb": "Vinnie is an approximately 12 year old friendly male cat.",
-   "_detail": {
-    "age": 144,
-    "stageHint": "unknown",
-    "sex": "M",
-    "blurb": "Vinnie is an approximately 12 year old friendly male cat.",
-    "notCat": false
-   },
-   "ageText": "12 years"
-  },
-  {
    "id": "celia:15686",
    "shelterId": "celia-lewisham",
    "name": "Gismo, Greta and Stripe",
@@ -2059,7 +1927,7 @@
    "reserved": true,
    "firstSeen": "2026-10-18T21:50:36Z",
    "_modified": "2026-11-27T10:12:40",
-   "ageMonths": 6.2,
+   "ageMonths": 6.3,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Gizmo is a friendly mother cat who is being cared for in one of our foster homes along with her 4 month old kittens Greta and…",
@@ -2125,7 +1993,7 @@
    "reserved": false,
    "firstSeen": "2026-10-03T13:29:34Z",
    "_modified": "2026-11-25T15:54:57",
-   "ageMonths": 26.7,
+   "ageMonths": 26.8,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cloud is a beautiful 2-year-old neutered female who is looking for her forever home.",
@@ -2147,7 +2015,7 @@
    "reserved": false,
    "firstSeen": "2026-09-30T09:38:13Z",
    "_modified": "2026-09-30T09:38:13",
-   "ageMonths": 74.8,
+   "ageMonths": 74.9,
    "stage": "adult",
    "sex": "F",
    "blurb": "Kitty and her daughter Parsnip are sadly in need of a new home as a result of a family member developing a severe cat allergy.",
@@ -2213,7 +2081,7 @@
    "reserved": false,
    "firstSeen": "2026-09-21T09:53:23Z",
    "_modified": "2026-09-21T09:53:23",
-   "ageMonths": 27.1,
+   "ageMonths": 27.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Jemima is a very pretty 2-year-old girl with a sweet and affectionate nature.",
@@ -2543,7 +2411,7 @@
    "reserved": false,
    "firstSeen": "2026-03-16T11:10:01Z",
    "_modified": "2026-03-19T11:30:30",
-   "ageMonths": 33.3,
+   "ageMonths": 33.4,
    "stage": "adult",
    "sex": "F",
    "blurb": "Wallis is an approximately 2-year-old neutered female who is searching for a patient and understanding home.",
@@ -2631,7 +2499,7 @@
    "reserved": false,
    "firstSeen": "2026-01-08T13:33:55Z",
    "_modified": "2026-01-08T13:33:55",
-   "ageMonths": 47.5,
+   "ageMonths": 47.6,
    "stage": "adult",
    "sex": "M",
    "blurb": "Dido and Michlu are a bonded pair looking for a new home together.",
