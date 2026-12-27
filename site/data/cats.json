@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:46:30.490Z",
+ "updatedAt": "2026-12-27T13:18:57.377Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-27T05:46:30.490Z"
+   "lastOk": "2026-12-27T13:18:57.377Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-27T05:46:30.490Z"
+   "lastOk": "2026-12-27T13:18:57.377Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-27T05:46:30.490Z"
+   "lastOk": "2026-12-27T13:18:57.377Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-27T05:46:30.490Z"
+   "lastOk": "2026-12-27T13:18:57.377Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,63 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:edwina",
+   "shelterId": "battersea",
+   "name": "Edwina",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/edwina",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xbsYyIAI-thumb.webp?itok=cYSXBcYw",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 25,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "F",
+   "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime.",
+   "_detail": {
+    "sex": "F",
+    "blurb": "Edwina is a charming little lady looking for her forever home with cosy blankets, and plenty of playtime."
+   },
+   "firstSeen": "2026-12-27T13:18:57.377Z",
+   "ageText": "2 years"
+  },
+  {
+   "id": "battersea:gingerbread-man",
+   "shelterId": "battersea",
+   "name": "The gingerbread man",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/gingerbread-man",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xwWc8IAE-thumb.webp?itok=ZK2DninI",
+   "breed": "Domestic Short-hair",
+   "ageMonths": 49,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": null,
+   "_detail": {
+    "sex": "M",
+    "blurb": null
+   },
+   "firstSeen": "2026-12-27T13:18:57.377Z",
+   "ageText": "4 years"
+  },
+  {
+   "id": "battersea:toji",
+   "shelterId": "battersea",
+   "name": "Toji",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/toji",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000ya0NBIAY-thumb.webp?itok=rsj-0orw",
+   "breed": "Domestic Medium-hair",
+   "ageMonths": 14,
+   "stage": "adult",
+   "reserved": true,
+   "sex": "M",
+   "blurb": "Looking for a little shadow to share your sofa, a playful companion to brighten your days and a furry friend to keep your lap…",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Looking for a little shadow to share your sofa, a playful companion to brighten your days and a furry friend to keep your lap…"
+   },
+   "firstSeen": "2026-12-27T13:18:57.377Z",
+   "ageText": "14 months"
+  },
   {
    "id": "battersea:maysilee",
    "shelterId": "battersea",
@@ -232,25 +289,6 @@
    "ageText": "12 years"
   },
   {
-   "id": "battersea:maui",
-   "shelterId": "battersea",
-   "name": "Maui",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/maui",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
-   "breed": "Domestic Long-hair",
-   "ageMonths": 70,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": null,
-   "_detail": {
-    "sex": "M",
-    "blurb": null
-   },
-   "firstSeen": "2026-12-24T18:44:47.322Z",
-   "ageText": "5 years"
-  },
-  {
    "id": "battersea:muaza",
    "shelterId": "battersea",
    "name": "Muaza",
@@ -287,25 +325,6 @@
    },
    "firstSeen": "2026-12-24T18:44:47.322Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:sophie",
-   "shelterId": "battersea",
-   "name": "Sophie",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/sophie",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yQII6IAO-thumb.webp?itok=sk-6xW5R",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 36,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "This delicious lady can be a bit shy when you first meet her but it doesn't take long for her to make friends.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "This delicious lady can be a bit shy when you first meet her but it doesn't take long for her to make friends."
-   },
-   "firstSeen": "2026-12-24T18:44:47.322Z",
-   "ageText": "3 years"
   },
   {
    "id": "battersea:stripes",
@@ -746,25 +765,6 @@
    "ageText": "3 years"
   },
   {
-   "id": "battersea:george",
-   "shelterId": "battersea",
-   "name": "George",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/george",
-   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000x23siIAA-thumb.webp?itok=jSALU0cK",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 36,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "M",
-   "blurb": "This handsome lad found cattery life hard and is currently in a home with one of our wonderful foster carers.",
-   "_detail": {
-    "sex": "M",
-    "blurb": "This handsome lad found cattery life hard and is currently in a home with one of our wonderful foster carers."
-   },
-   "firstSeen": "2026-12-17T19:45:14.047Z",
-   "ageText": "3 years"
-  },
-  {
    "id": "battersea:aswad",
    "shelterId": "battersea",
    "name": "Aswad",
@@ -773,7 +773,7 @@
    "breed": "Domestic Short-hair",
    "ageMonths": 43,
    "stage": "adult",
-   "reserved": false,
+   "reserved": true,
    "sex": "M",
    "blurb": "Big cheeks, lots to say and plenty of love to give!",
    "_detail": {
@@ -915,7 +915,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:24:54Z",
    "_modified": "2026-12-10T13:24:54",
-   "ageMonths": 60.5,
+   "ageMonths": 60.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Meet Picture Perfect Petra!",
@@ -937,7 +937,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:23:12Z",
    "_modified": "2026-12-10T13:23:12",
-   "ageMonths": 4.5,
+   "ageMonths": 4.6,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Introducing Mac and her lovely mum, Cheese!",
@@ -959,7 +959,7 @@
    "reserved": true,
    "firstSeen": "2026-12-10T13:07:15Z",
    "_modified": "2026-12-22T14:25:40",
-   "ageMonths": 3.5,
+   "ageMonths": 3.6,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Reserved Meet Maxine and Sugarplum, two gorgeous young tabby girls who are still finding their feet and learning that humans…",
@@ -981,7 +981,7 @@
    "reserved": false,
    "firstSeen": "2026-12-10T13:01:19Z",
    "_modified": "2026-12-10T13:01:19",
-   "ageMonths": 6.5,
+   "ageMonths": 6.6,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Meet Peter Rabbit and his sister Cotton Tail, two gorgeous six-month-old kittens who are looking for a special home together.",
@@ -1113,7 +1113,7 @@
    "reserved": false,
    "firstSeen": "2026-12-07T13:52:24Z",
    "_modified": "2026-12-21T11:35:17",
-   "ageMonths": 7.6,
+   "ageMonths": 7.7,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Trio of friendly seven month siblings (two male and one female) who have come in to our care after their owner moved abroad.",
@@ -1245,7 +1245,7 @@
    "reserved": false,
    "firstSeen": "2026-12-04T15:04:32Z",
    "_modified": "2026-12-04T15:04:32",
-   "ageMonths": 36.7,
+   "ageMonths": 36.8,
    "stage": "adult",
    "sex": "F",
    "blurb": "Davina is a 2–3-year-old girl who has sadly had a rather unsettled start to life.",
@@ -1465,7 +1465,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T11:45:24Z",
    "_modified": "2026-11-25T15:18:04",
-   "ageMonths": 37,
+   "ageMonths": 37.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Mable is a 3-year-old girl looking for a special home where she can continue to build her confidence and enjoy the comforts of…",
@@ -1487,7 +1487,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:29:49Z",
    "_modified": "2026-11-25T15:53:31",
-   "ageMonths": 25,
+   "ageMonths": 25.1,
    "stage": "adult",
    "sex": "F",
    "blurb": "Anna is a nearly 2-year-old girl looking for a loving new home after being sadly left in a carrier with a note explaining that…",
@@ -1509,7 +1509,7 @@
    "reserved": false,
    "firstSeen": "2026-11-25T09:14:44Z",
    "_modified": "2026-11-25T09:15:32",
-   "ageMonths": 11,
+   "ageMonths": 11.1,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Arabella is a beautiful 10-month-old girl with the sweetest nature and a lovely little personality that is really starting to…",
@@ -1575,7 +1575,7 @@
    "reserved": false,
    "firstSeen": "2026-11-22T11:18:58Z",
    "_modified": "2026-11-25T14:25:56",
-   "ageMonths": 61.1,
+   "ageMonths": 61.2,
    "stage": "adult",
    "sex": "F",
    "blurb": "Pinky is a friendly 5 year old deaf white female cat who has come into our care after her owner sadly passed away.",
@@ -2301,7 +2301,7 @@
    "reserved": false,
    "firstSeen": "2026-07-20T11:02:39Z",
    "_modified": "2026-07-20T11:02:39",
-   "ageMonths": 17.2,
+   "ageMonths": 17.3,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Meet Gabrella, Joxer & Xena – a beautiful family looking for their happy ending together.",
