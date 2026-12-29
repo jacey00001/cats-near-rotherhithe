@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:16:31.963Z",
+ "updatedAt": "2026-12-29T23:39:44.321Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-29T17:16:31.963Z"
+   "lastOk": "2026-12-29T23:39:44.321Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-29T17:16:31.963Z"
+   "lastOk": "2026-12-29T23:39:44.321Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-29T17:16:31.963Z"
+   "lastOk": "2026-12-29T23:39:44.321Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-29T17:16:31.963Z"
+   "lastOk": "2026-12-29T23:39:44.321Z"
   }
  ],
  "moreLinks": [
@@ -105,7 +105,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/domino",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000xanIAIAY-thumb.webp?itok=oWrZKDFS",
    "breed": "Domestic Short-hair",
-   "ageMonths": 15,
+   "ageMonths": 16,
    "stage": "adult",
    "reserved": false,
    "sex": "F",
@@ -115,7 +115,7 @@
     "blurb": null
    },
    "firstSeen": "2026-12-29T17:16:31.963Z",
-   "ageText": "15 months"
+   "ageText": "16 months"
   },
   {
    "id": "battersea:gingerbread",
@@ -1597,7 +1597,7 @@
    "reserved": false,
    "firstSeen": "2026-11-18T15:06:42Z",
    "_modified": "2026-12-21T11:37:38",
-   "ageMonths": 4.3,
+   "ageMonths": 4.4,
    "stage": "kitten",
    "sex": "mixed",
    "blurb": "Sam (tabby) and Dougie (white/black) are approx 3 month old brothers and Pawticia is their approx 3 months old cousin.",
@@ -1795,7 +1795,7 @@
    "reserved": false,
    "firstSeen": "2026-11-09T12:44:33Z",
    "_modified": "2026-11-09T12:44:33",
-   "ageMonths": 13.6,
+   "ageMonths": 13.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "Beautiful Daniella is just over a year old and is yet another young mum who found herself pregnant and seemingly abandoned, with…",
@@ -2125,7 +2125,7 @@
    "reserved": true,
    "firstSeen": "2026-09-09T15:56:55Z",
    "_modified": "2026-11-02T14:39:07",
-   "ageMonths": 39.6,
+   "ageMonths": 39.7,
    "stage": "adult",
    "sex": "F",
    "blurb": "ON HOLD Peppermint Patti is a beautiful 3-year-old neutered girl who is searching for her forever home.",
@@ -2389,7 +2389,7 @@
    "reserved": false,
    "firstSeen": "2026-03-23T09:37:33Z",
    "_modified": "2026-03-23T09:37:33",
-   "ageMonths": 21.2,
+   "ageMonths": 21.3,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Oscar and Tilly are a brother-and-sister pair, nearly one year old, who have come a long way since arriving as timid kittens.",
@@ -2565,7 +2565,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:55:49Z",
    "_modified": "2026-03-30T09:30:41",
-   "ageMonths": 31.5,
+   "ageMonths": 31.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically give birth to two litter of kittens, the first litter in Spring and the second in late…",
@@ -2609,7 +2609,7 @@
    "reserved": false,
    "firstSeen": "2024-07-22T12:28:30Z",
    "_modified": "2026-03-30T09:32:36",
-   "ageMonths": 31.5,
+   "ageMonths": 31.6,
    "stage": "adult",
    "sex": "F",
    "blurb": "Cats are seasonal breeders and typically have two litters a year, Spring and Summer.",
