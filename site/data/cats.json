@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:39:44.321Z",
+ "updatedAt": "2026-12-30T06:29:52.733Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -21,7 +21,7 @@
    "distanceMi": 1.7,
    "count": 38,
    "kittens": 11,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-29T23:39:44.321Z"
   },
   {
@@ -39,7 +39,7 @@
    "distanceMi": 2.6,
    "count": 56,
    "kittens": 11,
-   "status": "ok",
+   "status": "stale",
    "lastOk": "2026-12-29T23:39:44.321Z"
   },
   {
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-29T23:39:44.321Z"
+   "lastOk": "2026-12-30T06:29:52.733Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 3,
    "status": "ok",
-   "lastOk": "2026-12-29T23:39:44.321Z"
+   "lastOk": "2026-12-30T06:29:52.733Z"
   }
  ],
  "moreLinks": [
@@ -219,7 +219,7 @@
    "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/santa",
    "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000ytO0mIAE-thumb.webp?itok=oYOFT88U",
    "breed": "Domestic Short-hair",
-   "ageMonths": 24,
+   "ageMonths": 25,
    "stage": "adult",
    "reserved": false,
    "sex": "M",
