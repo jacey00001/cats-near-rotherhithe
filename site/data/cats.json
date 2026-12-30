@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T17:00:32.262Z",
+ "updatedAt": "2026-12-30T23:38:59.225Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-30T17:00:32.262Z"
+   "lastOk": "2026-12-30T23:38:59.225Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2026-12-30T17:00:32.262Z"
+   "lastOk": "2026-12-30T23:38:59.225Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2026-12-30T17:00:32.262Z"
+   "lastOk": "2026-12-30T23:38:59.225Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 2,
    "status": "ok",
-   "lastOk": "2026-12-30T17:00:32.262Z"
+   "lastOk": "2026-12-30T23:38:59.225Z"
   }
  ],
  "moreLinks": [
@@ -98,6 +98,25 @@
   }
  ],
  "cats": [
+  {
+   "id": "battersea:atlas",
+   "shelterId": "battersea",
+   "name": "Atlas",
+   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/atlas",
+   "img": "https://www.battersea.org.uk/sites/default/files/styles/max_animal_325x325/public/animal_images/068Nz00000yPscBIAS-thumb.webp?itok=6mYLeTV_",
+   "breed": "Ragdoll",
+   "ageMonths": 57,
+   "stage": "adult",
+   "reserved": false,
+   "sex": "M",
+   "blurb": "Atlas is a chatty lad who loves to tell his carers all about his day as you go and visit him.",
+   "_detail": {
+    "sex": "M",
+    "blurb": "Atlas is a chatty lad who loves to tell his carers all about his day as you go and visit him."
+   },
+   "firstSeen": "2026-12-30T23:38:59.225Z",
+   "ageText": "4 years"
+  },
   {
    "id": "battersea:george",
    "shelterId": "battersea",
@@ -135,25 +154,6 @@
    },
    "firstSeen": "2026-12-30T17:00:32.262Z",
    "ageText": "2 years"
-  },
-  {
-   "id": "battersea:maisy",
-   "shelterId": "battersea",
-   "name": "Maisy",
-   "url": "https://www.battersea.org.uk/cats/cat-rehoming-gallery/maisy",
-   "img": "https://www.battersea.org.uk/sites/default/files/2023-04/noimage.jpg",
-   "breed": "Domestic Short-hair",
-   "ageMonths": 53,
-   "stage": "adult",
-   "reserved": false,
-   "sex": "F",
-   "blurb": "Maisy is a sweet, affectionate girl with a sensitive little soul.",
-   "_detail": {
-    "sex": "F",
-    "blurb": "Maisy is a sweet, affectionate girl with a sensitive little soul."
-   },
-   "firstSeen": "2026-12-30T17:00:32.262Z",
-   "ageText": "4 years"
   },
   {
    "id": "battersea:muaza",
@@ -1751,7 +1751,7 @@
    "reserved": false,
    "firstSeen": "2026-11-10T18:02:31Z",
    "_modified": "2026-11-10T18:02:31",
-   "ageMonths": 6.6,
+   "ageMonths": 6.7,
    "stage": "kitten",
    "sex": "F",
    "blurb": "Luka and Fairy are two lovely 5-month-old girls looking for a home together.",
@@ -2147,7 +2147,7 @@
    "reserved": false,
    "firstSeen": "2026-09-07T13:46:16Z",
    "_modified": "2026-11-30T12:15:41",
-   "ageMonths": 9.7,
+   "ageMonths": 9.8,
    "stage": "kitten",
    "sex": "M",
    "blurb": "Basil and Buster are brothers who are six months old.",
@@ -2191,7 +2191,7 @@
    "reserved": false,
    "firstSeen": "2026-08-26T10:50:53Z",
    "_modified": "2026-11-25T15:18:53",
-   "ageMonths": 64.1,
+   "ageMonths": 64.2,
    "stage": "adult",
    "sex": "M",
    "blurb": "Donkey is a handsome 5-year-old boy looking for a loving new home after experiencing a very difficult year.",
