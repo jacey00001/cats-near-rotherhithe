@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T23:39:14.600Z",
+ "updatedAt": "2027-01-02T06:17:49.768Z",
  "origin": {
   "label": "Rotherhithe, SE16",
   "lat": 51.495,
@@ -22,7 +22,7 @@
    "count": 38,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2027-01-01T23:39:14.600Z"
+   "lastOk": "2027-01-02T06:17:49.768Z"
   },
   {
    "id": "celia-canning-town",
@@ -40,7 +40,7 @@
    "count": 56,
    "kittens": 11,
    "status": "ok",
-   "lastOk": "2027-01-01T23:39:14.600Z"
+   "lastOk": "2027-01-02T06:17:49.768Z"
   },
   {
    "id": "cp-blackheath",
@@ -59,7 +59,7 @@
    "count": 1,
    "kittens": 0,
    "status": "ok",
-   "lastOk": "2027-01-01T23:39:14.600Z"
+   "lastOk": "2027-01-02T06:17:49.768Z"
   },
   {
    "id": "battersea",
@@ -77,7 +77,7 @@
    "count": 24,
    "kittens": 2,
    "status": "ok",
-   "lastOk": "2027-01-01T23:39:14.600Z"
+   "lastOk": "2027-01-02T06:17:49.768Z"
   }
  ],
  "moreLinks": [
@@ -2367,7 +2367,7 @@
    "reserved": false,
    "firstSeen": "2026-05-26T08:20:39Z",
    "_modified": "2026-05-26T08:20:39",
-   "ageMonths": 19.2,
+   "ageMonths": 19.3,
    "stage": "adult",
    "sex": "F",
    "blurb": "Erica is a sweet and affectionate 1-year-old neutered girl looking for her forever home.",
@@ -2389,7 +2389,7 @@
    "reserved": false,
    "firstSeen": "2026-03-23T09:37:33Z",
    "_modified": "2026-03-23T09:37:33",
-   "ageMonths": 21.3,
+   "ageMonths": 21.4,
    "stage": "adult",
    "sex": "mixed",
    "blurb": "Oscar and Tilly are a brother-and-sister pair, nearly one year old, who have come a long way since arriving as timid kittens.",
